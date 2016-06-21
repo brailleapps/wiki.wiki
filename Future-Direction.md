@@ -18,13 +18,13 @@ Error messages in the DP2 environment are not as good as they could be.
 
 ## Tables ##
 Tables have been implemented, but could be improved. Speed could be improved by limiting the options tried. Also, there are some changes needed to the layout and the code should be cleaned up. See 
-[#159](https://github.com/brailleapps/dotify/issues/159)
-[#166](https://github.com/brailleapps/dotify/issues/166)
-[#167](https://github.com/brailleapps/dotify/issues/167)
-[#168](https://github.com/brailleapps/dotify/issues/168)
-[#169](https://github.com/brailleapps/dotify/issues/169)
-[#170](https://github.com/brailleapps/dotify/issues/170)
-[#177](https://github.com/brailleapps/dotify/issues/177)
+[#159](https://github.com/brailleapps/dotify/issues/159),
+[#166](https://github.com/brailleapps/dotify/issues/166),
+[#167](https://github.com/brailleapps/dotify/issues/167),
+[#168](https://github.com/brailleapps/dotify/issues/168),
+[#169](https://github.com/brailleapps/dotify/issues/169),
+[#170](https://github.com/brailleapps/dotify/issues/170),
+[#177](https://github.com/brailleapps/dotify/issues/177),
 [#186](https://github.com/brailleapps/dotify/issues/186).
 
 ## Epub/html ##
@@ -33,21 +33,21 @@ Only the very fundamentals of epub/html support exists. The layout of epub is fa
 
 ## XML data ##
 There are some restrictions in the handling of XML data that, while not urgent, can cause some problems in the long run, and should be resolved. Also, the code should be cleaned up. See
-[#170](https://github.com/brailleapps/dotify/issues/170)
-[#179](https://github.com/brailleapps/dotify/issues/179)
+[#170](https://github.com/brailleapps/dotify/issues/170),
+[#179](https://github.com/brailleapps/dotify/issues/179),
 [#181](https://github.com/brailleapps/dotify/issues/181).
 
 ## Volume breaking ##
 The volume breaking improvements planned within the project are not finished. Volume breaking isn't as robust as it could be, as it requires the number of volumes to be within one of the minimum possible value. Also, the moving of block content off a sheet and onto the next one if a break occurs has not been implemented. See
-[#6](https://github.com/brailleapps/dotify/issues/6)
-[#61](https://github.com/brailleapps/dotify/issues/61)
-[#93](https://github.com/brailleapps/dotify/issues/93)
-[#104](https://github.com/brailleapps/dotify/issues/104)
-[#180](https://github.com/brailleapps/dotify/issues/180)
+[#6](https://github.com/brailleapps/dotify/issues/6),
+[#61](https://github.com/brailleapps/dotify/issues/61),
+[#93](https://github.com/brailleapps/dotify/issues/93),
+[#104](https://github.com/brailleapps/dotify/issues/104),
+[#180](https://github.com/brailleapps/dotify/issues/180).
 
 ## Task options ##
-Task options with appropriate descriptions should be available to users, so that functionality that already exist can be used.
-[#81](https://github.com/brailleapps/dotify/issues/81)
+Task options with appropriate descriptions should be available to users, so that functionality that already exist can be used. See
+[#81](https://github.com/brailleapps/dotify/issues/81).
 
 # Work  not started #
 - Contracted braille (Swedish)
@@ -86,7 +86,7 @@ The support for Braille CSS that was developed in the project should also be mad
 A standalone GUI for Dotify based on the same technology as Easy Embossing Utility, but with less focus on embossing and more focus on supporting the full range of tools in Dotify/Braille Utils. The preview functionality should remain an important part of the new application.
 
 ## CSS support ##
-A braille friendly interpretation of CSS instructions would enable users to easily convert any xml based document.
+A braille friendly interpretation of standard CSS instructions would enable users to easily convert any xml based document.
 
 ## Mathematics ##
 Support for mathematics would complete the Dotify feature set.
