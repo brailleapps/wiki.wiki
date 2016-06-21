@@ -1,0 +1,72 @@
+# Introduction #
+The Braille in Daisy Pipeline 2 project is completed. A new system, in part based on Dotify, is now available in the Daisy Pipeline 2. During the course of the project, several new features have been implemented and many parts of the system have been changed. Some of the goals set a year ago have been fulfilled, others have yet to be realized.
+
+# Improvements #
+- Validation
+- Error messages
+- Tables
+- Epub
+- XML data
+- Volume breaking
+- Task options
+
+## Validation ##
+In the DP2 environment, the input and output files are not validated, making the process of detecting errors in the input or in the conversion slower.
+
+## Error messages ##
+Error messages in the DP2 environment are not as good as they could be.
+
+## Tables ##
+Tables have been implemented, but could be improved. Speed could be improved by limiting the options tried. Also, there are some changes needed to the layout and the code should be cleaned up.
+
+## Epub ##
+Only the very fundamentals of epub/html support exists. The layout of epub is far inferior to that of DTBook. Only valid XHTML can be used.
+
+## XML data ##
+There are some restrictions in the handling of XML data that, while not urgent, can cause some problems in the long run, and should be resolved. Also, the code should be cleaned up.
+
+## Volume breaking ##
+The volume breaking improvements planned within the project are not finished. Volume breaking isn't as robust as it could be, as it requires the number of volumes to be within one of the minimum possible value. Also, the moving of block content off a sheet and onto the next one if a break occurs has not been implemented.  
+
+## Task options ##
+Task options with appropriate descriptions should be available to users, so that functionality that already exist can be used.
+
+# Work  not started #
+- Contracted braille (Swedish)
+- Support for a braille translation format (e.g. Liblouis table format)
+- Support for additional languages
+- Task assembly
+- Non-standard hyphenation
+- Braille CSS
+
+## Contracted braille ##
+Support for contracted braille was part of the original plan, but is still not started.
+
+## Support for a braille translation format ##
+Support for a braille translation format would make it easier to add new languages and is a missing piece in the suite of specifications.
+
+## Support for additional languages ##
+Supporting more languages would make it a better production tool.
+
+## Task assembly ##
+Assembling the task system is currently done manually, but the future direction should be that this should be done automatically, based on the specification of each individual task.
+
+## Non-standard hyphenation ##
+Support for non-standard hyphenation is already supported in some parts of the system, but it is not yet supported by the hyphenation library texhyphj nor by OBFL.
+
+## Braille CSS ##
+The support for Braille CSS that was developed in the project should also be made available in standalone Dotify.
+
+# Future ideas #
+- Standalone GUI for Dotify
+- CSS support
+- Mathematics
+
+## Standalone GUI for Dotify ##
+A standalone GUI for Dotify based on the same technology as Easy Embossing Utility, but with less focus on embossing and more focus on supporting the full range of tools in Dotify/Braille Utils. The preview functionality should remain an important part of the new application.
+
+## CSS support ##
+A braille friendly interpretation of CSS instructions would enable users to easily convert any xml based document.
+
+## Mathematics ##
+Support for mathematics would complete the Dotify feature set.
