@@ -42,6 +42,7 @@ The volume breaking improvements planned within the project are not finished. Vo
 
 ## Task options ##
 Task options with appropriate descriptions should be available to users, so that functionality that already exist can be used.
+[#81](https://github.com/brailleapps/dotify/issues/81)
 
 # Work  not started #
 - Contracted braille (Swedish)
