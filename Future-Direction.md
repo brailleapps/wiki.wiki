@@ -5,7 +5,7 @@ The Braille in Daisy Pipeline 2 project is completed. A new system, in part base
 - Validation
 - Error messages
 - Tables
-- Epub
+- Epub/html
 - XML data
 - Volume breaking
 - Task options
@@ -17,13 +17,24 @@ In the DP2 environment, the input and output files are not validated, making the
 Error messages in the DP2 environment are not as good as they could be.
 
 ## Tables ##
-Tables have been implemented, but could be improved. Speed could be improved by limiting the options tried. Also, there are some changes needed to the layout and the code should be cleaned up.
+Tables have been implemented, but could be improved. Speed could be improved by limiting the options tried. Also, there are some changes needed to the layout and the code should be cleaned up. See 
+[#159](https://github.com/brailleapps/dotify/issues/159)
+[#166](https://github.com/brailleapps/dotify/issues/166)
+[#167](https://github.com/brailleapps/dotify/issues/167)
+[#168](https://github.com/brailleapps/dotify/issues/168)
+[#169](https://github.com/brailleapps/dotify/issues/169)
+[#170](https://github.com/brailleapps/dotify/issues/170)
+[#177](https://github.com/brailleapps/dotify/issues/177)
+[#186](https://github.com/brailleapps/dotify/issues/186).
 
-## Epub ##
+## Epub/html ##
 Only the very fundamentals of epub/html support exists. The layout of epub is far inferior to that of DTBook. Only valid XHTML can be used.
 
 ## XML data ##
-There are some restrictions in the handling of XML data that, while not urgent, can cause some problems in the long run, and should be resolved. Also, the code should be cleaned up.
+There are some restrictions in the handling of XML data that, while not urgent, can cause some problems in the long run, and should be resolved. Also, the code should be cleaned up. See
+[#170](https://github.com/brailleapps/dotify/issues/170)
+[#179](https://github.com/brailleapps/dotify/issues/179)
+[#181](https://github.com/brailleapps/dotify/issues/181).
 
 ## Volume breaking ##
 The volume breaking improvements planned within the project are not finished. Volume breaking isn't as robust as it could be, as it requires the number of volumes to be within one of the minimum possible value. Also, the moving of block content off a sheet and onto the next one if a break occurs has not been implemented.  
