@@ -38,7 +38,12 @@ There are some restrictions in the handling of XML data that, while not urgent, 
 [#181](https://github.com/brailleapps/dotify/issues/181).
 
 ## Volume breaking ##
-The volume breaking improvements planned within the project are not finished. Volume breaking isn't as robust as it could be, as it requires the number of volumes to be within one of the minimum possible value. Also, the moving of block content off a sheet and onto the next one if a break occurs has not been implemented.  
+The volume breaking improvements planned within the project are not finished. Volume breaking isn't as robust as it could be, as it requires the number of volumes to be within one of the minimum possible value. Also, the moving of block content off a sheet and onto the next one if a break occurs has not been implemented. See
+[#6](https://github.com/brailleapps/dotify/issues/6)
+[#61](https://github.com/brailleapps/dotify/issues/61)
+[#93](https://github.com/brailleapps/dotify/issues/93)
+[#104](https://github.com/brailleapps/dotify/issues/104)
+[#180](https://github.com/brailleapps/dotify/issues/180)
 
 ## Task options ##
 Task options with appropriate descriptions should be available to users, so that functionality that already exist can be used.
