@@ -56,6 +56,7 @@ Task options with appropriate descriptions should be available to users, so that
 - Task assembly
 - Non-standard hyphenation
 - Braille CSS
+- Editing
 
 ## Contracted braille ##
 Support for contracted braille was part of the original plan, but is still not started.
@@ -76,6 +77,9 @@ Support for non-standard hyphenation is already supported in some parts of the s
 
 ## Braille CSS ##
 The support for Braille CSS that was developed in the project should also be made available in standalone Dotify.
+
+## Editing ##
+Adding support for an interactive braille editor is within reach, but requires a significant amount of work.
 
 # Future ideas #
 - Standalone GUI for Dotify
