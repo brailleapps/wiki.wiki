@@ -1,7 +1,7 @@
 # Introduction #
 The Braille in Daisy Pipeline 2 project is completed. A new system, in part based on Dotify, is now available in the Daisy Pipeline 2. During the course of the project, several new features have been implemented and many parts of the system have been changed. Some of the [goals set for Dotify](https://github.com/brailleapps/dotify/wiki/FutureDirection) in the spring of 2015 have been fulfilled, others have yet to be realized.
 
-# Improvements #
+# Things to improve #
 - Validation
 - Error messages
 - Tables
