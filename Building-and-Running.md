@@ -1,0 +1,33 @@
+# Building and Running #
+
+## Building ##
+Building is done with [[Gradle|https://gradle.org/]]. Each project is built with
+
+``gradlew build``
+
+The gradle build can also generate Javadoc and run unit tests.
+
+Files created as a result of running gradle are placed in the `build` directory of each project. The `build` directory should not be added to the repository.
+
+If a build needs files to complete its task, they can be placed in a `build-resources` directory.
+
+Note: Some files related to the build process might still be placed in an `ant-build` directory.
+
+## IDE ##
+Files for Eclipse Mars exist in the repository.
+
+## Testing ##
+Unit tests can performed by running 
+
+``gradlew check``
+
+## Committing code ##
+If applicable, add unit tests to verify your changes and make sure that all unit tests pass before committing code to the project. Also, remember to enter a descriptive commit comment, describing the key aspects of your work.
+
+## CI ##
+Continuous building is done with [[Travis CI|https://travis-ci.org/]]. The build status should be at the top of each project's README.md.
+
+To facilitate continuous building, it is desired to only produce one artifact (jar) per project.
+
+## Publishing artifacts ##
+Artifacts should be automatically uploaded to Sonatype by Travis. Snapshot versions are subsequently available for use in other projects. Release versions require manual releasing using an appropriately configured Sonatype account. 
