@@ -1,4 +1,4 @@
-# Project types #
+# Project type badges #
 
 ## Application ##
 Indicates that the project artifact is an application.
