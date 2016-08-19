@@ -20,3 +20,10 @@ Indicates that the project artifact is an implementation bundle that is accessed
 ```markdown
 [![Type](https://img.shields.io/badge/type-service_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
 ```
+
+## Tools bundle ##
+Indicates that the project artifact is a tools bundle, providing both a public API and the necessary implementations.
+
+```markdown
+[![Type](https://img.shields.io/badge/type-tools_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
+```
