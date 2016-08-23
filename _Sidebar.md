@@ -1,11 +1,10 @@
 * [[Welcome|Home]]
-* Overviews
- * [[Project Overview|Overview-of-Brailleapps-projects]]
- * [[Functional Overview|Functional-overview]]
 * [[Design|Design]]
+ * [[Functional Overview|Functional-overview]]
  * [[Service Discovery|Service-discovery]]
  * [[About PEF|About-PEF]]
 * Coding
+ * [[Project Overview|Overview-of-Brailleapps-projects]]
  * [[Building and Running|Building-and-Running]]
  * [[Documentation|Documentation]]
    * [[Badges|Badges]]
