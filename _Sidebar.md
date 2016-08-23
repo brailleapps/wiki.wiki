@@ -1,5 +1,7 @@
 * [[Welcome|Home]]
-* [[Project Overview|Overview-of-Brailleapps-projects]]
+* Overviews
+ * [[Project Overview|Overview-of-Brailleapps-projects]]
+ * [[Functional Overview|Functional-overview]]
 * [[Design|Design]]
  * [[Service Discovery|Service-discovery]]
  * [[About PEF|About-PEF]]
