@@ -14,7 +14,7 @@
        * [[Hyphenator|Hyphenator]]
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
  * [[About PEF|About-PEF]]
-* Coding
+* [[Coding|Coding]]
  * [[Project Overview|Overview-of-Brailleapps-projects]]
  * [[Building and Running|Building-and-Running]]
  * [[Documentation|Documentation]]
