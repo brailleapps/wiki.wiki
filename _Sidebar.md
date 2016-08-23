@@ -8,6 +8,7 @@
     * [[Inputs|Dotify-Inputs]]
     * [[Outputs|Dotify-Outputs]]
     * [[Components|Dotify-Components]]
+       * [[Source Format Interpreter|Source-format-interpreter]]
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
  * [[About PEF|About-PEF]]
 * Coding
