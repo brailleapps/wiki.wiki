@@ -3,8 +3,8 @@
  * [[Functional Overview|Functional-overview]]
  * [[Service Discovery|Service-discovery]]
  * [[Dotify|Dotify-Design]]
-   * [[Inputs|Dotify-Inputs]]
-   * [[Components|Dotify-Components]]
+    * [[Inputs|Dotify-Inputs]]
+    * [[Components|Dotify-Components]]
  * [[About PEF|About-PEF]]
 * Coding
  * [[Project Overview|Overview-of-Brailleapps-projects]]
