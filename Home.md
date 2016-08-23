@@ -1,6 +1,6 @@
 Welcome to the Brailleapps common wiki!
 
-This is a developer oriented wiki, for user documentation, see the documentation supplied with the application. 
+See the sidebar for a list of topics covered. Note that this is a developer oriented wiki, for user documentation, see the documentation supplied with the application. 
 
 ## Having problems? ##
 If you have found a problem in one of the applications, feel free to report it in the [common issue tracker](https://github.com/brailleapps/issues/issues). Or, if you know which component the error is in, you can use the issue tracker of the corresponding project.
