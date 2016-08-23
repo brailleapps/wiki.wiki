@@ -1,4 +1,5 @@
 * [[Welcome|Home]]
+* [[Collaboration|Collaboration]]
 * Background
   * [[Dotify History|Dotify-History]]
 * [[Design|Design]]
