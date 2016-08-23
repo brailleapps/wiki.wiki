@@ -3,6 +3,8 @@ The Portable Embosser Format (PEF) is a data format for representing braille boo
 
 PEF builds on XML, Unicode and Dublin Core. Three well known, widely used and reliable technologies.
 
+PEF has been been awarded with the [Braille21 Award](http://braille21.dzb.de/en/programme). A one-time award presented at the Braille21 conference in Leipzig.
+
 ## Reasons for developing PEF ##
   * To facilitate ordering of additional braille copies at a later point in time
   * To ensure readability of material many years from now, e.g. when investing in an digitizing effort, the result must be persistently readable
