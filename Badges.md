@@ -39,7 +39,7 @@ Indicates that the project artifact is a consumer of an externally defined API. 
 
 A consumer bundle contains code that uses an API.
 
-A consumer bundle typically accesses one or more OSGi services; it does not usually publish an OSGi service itself (unless it is acting as a hybrid of a consumer and a provider).
+A consumer bundle typically accesses one or more services; it does not usually publish a service itself (unless it is acting as a hybrid of a consumer and a provider).
 
 ```markdown
 [![Type](https://img.shields.io/badge/type-consumer_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
