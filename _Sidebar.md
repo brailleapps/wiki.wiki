@@ -2,7 +2,8 @@
 * [[Design|Design]]
  * [[Functional Overview|Functional-overview]]
  * [[Service Discovery|Service-discovery]]
- * [[Dotify|Dotify-design]]
+ * [[Dotify|Dotify-Design]]
+   * [[Inputs|Dotify-Inputs]]
  * [[About PEF|About-PEF]]
 * Coding
  * [[Project Overview|Overview-of-Brailleapps-projects]]
