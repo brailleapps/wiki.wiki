@@ -1,4 +1,7 @@
-# Project badges #
+# Type badge #
+The type badge indicate the type of artifact produced by the project.
+
+Note that some type blending may occur. For example, an API that provides some essential default implementations can still be classified as an API.
 
 ## Application ##
 Indicates that the project artifact is an application.
@@ -10,20 +13,47 @@ Indicates that the project artifact is an application.
 ## API ##
 Indicates that the project artifact is an API.
 
+A pure API bundle contains only Java interfaces (or abstract classes), which are public. The implementation of the API is meant to be provided in a separate bundle or JAR.
+
+An API bundle does not publish or access any services.
+
 ```markdown
 [![Type](https://img.shields.io/badge/type-api-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
 ```
 
-## Service bundle ##
+## Provider bundle ##
+(previously Service bundle)
+
 Indicates that the project artifact is an implementation bundle that is accessed via some externally defined API.
 
+A provider bundle contains the classes that implement an API. Usually, the classes in a provider bundle are all private and are not exported from the bundle.
+
+The natural mechanism for a provider bundle to expose its functionality is to create and publish one or more services (where the services are then accessed through the public API).
+
 ```markdown
-[![Type](https://img.shields.io/badge/type-service_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
+[![Type](https://img.shields.io/badge/type-provider_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
 ```
 
-## Tools bundle ##
-Indicates that the project artifact is a tools bundle, providing both a public API and the necessary implementations.
+## Consumer bundle ##
+Indicates that the project artifact is a consumer of an externally defined API. As such, it will require concrete implementations (provider bundles) to function.
+
+A consumer bundle contains code that uses an API.
+
+A consumer bundle typically accesses one or more OSGi services; it does not usually publish an OSGi service itself (unless it is acting as a hybrid of a consumer and a provider).
 
 ```markdown
-[![Type](https://img.shields.io/badge/type-tools_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
+[![Type](https://img.shields.io/badge/type-consumer_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
+```
+
+## Library bundle ##
+(previously Tools bundle)
+
+Indicates that the project artifact is a library bundle, providing both a public API and the necessary implementations.
+
+A library bundle contains Java classes and interfaces, which are public and intended to be used by other bundles. Often, in a library, there is no formal separation between API interfaces and implementation classes. Instead, developers simply instantiate and use the classes provided by the library.
+
+A library bundle does not publish or access any services.
+
+```markdown
+[![Type](https://img.shields.io/badge/type-library_bundle-blue.svg)](https://github.com/brailleapps/wiki/wiki/Types)
 ```
