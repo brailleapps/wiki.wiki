@@ -6,6 +6,7 @@ Unless explicitly stated in the project specific documentation, the code should 
   * Extensible
   * Platform independent
   * Independent of third party libraries (to the greatest extent possible)
+  * easy for others to extend (by providing additional implementations)
 
 ## Core technologies ##
  * Java
