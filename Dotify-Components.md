@@ -13,7 +13,7 @@ In a modular work-flow, each module is focused on a specific task. Dotify is des
 
 ## Scope of Dotify ##
 The scope of Dotify includes the following top level components:
-  1. [Source format interpreter](SourceFormatInterpreter)
+  1. [Source Format Interpreter](Source-format-interpreter)
   1. [Formatter](Formatter)
   1. [Translator](Translator)
   1. [Hyphenator](Hyphenator)
