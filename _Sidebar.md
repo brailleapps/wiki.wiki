@@ -3,6 +3,7 @@
  * [[About PEF|About-PEF]]
 * Coding
  * [[Building and Running|Building-and-Running]]
+ * [[Service Discovery|Service-discovery]]
  * [[Documentation|Documentation]]
    * [[Badges|Badges]]
  * [[Versioning|Versioning]]
