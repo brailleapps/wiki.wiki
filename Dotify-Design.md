@@ -12,7 +12,7 @@ Building and testing: JUnit, Gradle, Git
 As Dotify is intended for high-volume, automated use, reliability and an error free output should be key aspects in any design choice. For example, loss of text or debug messages in the braille output are of course unacceptable.
 
 ### Modular ###
-One design goal of Dotify is to establish a more [modular approach](Components) to Braille translation and formatting.
+One design goal of Dotify is to establish a more [[modular approach|Dotify-Components]] to Braille translation and formatting.
 
 ### Server friendly ###
 As multi core hardware is becoming commonplace it is desired to aim for thread safe implementations and use shared resources efficiently. In addition, the lifespan of objects should be carefully considered in order to avoid problems when running for an extended period of time.
