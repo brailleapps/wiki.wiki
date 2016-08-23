@@ -5,6 +5,7 @@
  * [[Dotify|Dotify-Design]]
     * [[Inputs|Dotify-Inputs]]
     * [[Components|Dotify-Components]]
+    * [[Points of Interaction|Dotify-Points-of-Interaction]]
  * [[About PEF|About-PEF]]
 * Coding
  * [[Project Overview|Overview-of-Brailleapps-projects]]
