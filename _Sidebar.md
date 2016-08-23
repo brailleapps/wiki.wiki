@@ -11,6 +11,7 @@
        * [[Source Format Interpreter|Source-format-interpreter]]
        * [[Formatter|Formatter]]
        * [[Translator|Translator]]
+       * [[Hyphenator|Hyphenator]]
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
  * [[About PEF|About-PEF]]
 * Coding
