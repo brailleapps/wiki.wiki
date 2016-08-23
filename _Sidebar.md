@@ -6,6 +6,7 @@
  * [[Service Discovery|Service-discovery]]
  * [[Dotify|Dotify-Design]]
     * [[Inputs|Dotify-Inputs]]
+    * [[Outputs|Dotify-Outputs]]
     * [[Components|Dotify-Components]]
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
  * [[About PEF|About-PEF]]
