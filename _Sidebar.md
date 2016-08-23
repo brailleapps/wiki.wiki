@@ -1,4 +1,6 @@
 * [[Welcome|Home]]
+* Background
+  * [[Dotify History|Dotify-History]]
 * [[Design|Design]]
  * [[Functional Overview|Functional-overview]]
  * [[Service Discovery|Service-discovery]]
