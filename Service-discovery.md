@@ -1,7 +1,7 @@
 Projects may support both OSGi and SPI and both technologies can be used for discovering implementations at runtime. Here's a very short introduction to both technologies.
 
 ## SPI ##
-The SPI is part of the Java API and it is easy to use. It does however have some inherent problems, which is why OSGi came to be in the first place.
+The SPI is part of the Java API and it is easy to use. It does however have some inherent problems, which is one of the reasons why OSGi came to be in the first place.
 
 Implementations that are to be provided as Java services must be registered in the `META-INF/services` folder. That folder should contain one file for each SPI interface. The file name must be equal to the interface's canonical name. The contents of each file should be a list of canonical names of implementing classes.
 
