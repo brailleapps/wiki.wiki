@@ -1,5 +1,7 @@
 Projects may support both OSGi and SPI and both technologies can be used for discovering implementations at runtime. Here's a very short introduction to both technologies.
 
+Currently, both technologies should be supported if possible, see below on how to accomplish that.
+
 ## SPI ##
 The SPI is part of the Java API and it is easy to use. It does however have some inherent problems, which is one of the reasons why OSGi came to be in the first place.
 
