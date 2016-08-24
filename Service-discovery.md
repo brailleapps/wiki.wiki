@@ -20,7 +20,7 @@ The annotations are used to generate xml-files (a.k.a. "declarative services") a
 ## Supporting both SPI and OSGi ##
 Supporting both SPI and OSGi is not exactly straight forward, but it can be done reliably.
 
-The pattern used throughout the projects here is to include a special method called `setCreatedWithSPI()` on factories which may be discovered by both SPI and OSGi.
+The pattern used throughout the projects here is to include a special method called `setCreatedWithSPI()` on interfaces which may be discovered by both SPI and OSGi.
 
 Note that both SPI and OSGi rely on a public constructor that takes no arguments.
 
