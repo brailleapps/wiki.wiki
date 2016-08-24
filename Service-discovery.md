@@ -1,13 +1,14 @@
-Projects may support both OSGi and SPI and both technologies can be used for discovering implementations at runtime. Here's a very short introduction to both technologies.
+OSGi and SPI are two technologies that can be used for discovering implementations at runtime. Projects should support both technologies if possible. See below on how to accomplish that. 
 
-Currently, both technologies should be supported if possible, see below on how to accomplish that.
+## Introduction ##
+First a very brief introduction to these technologies.
 
-## SPI ##
+### SPI ###
 The SPI is part of the Java API and it is easy to use. It does however have some inherent problems, which is one of the reasons why OSGi came to be in the first place.
 
 Implementations that are to be provided as Java services must be registered in the `META-INF/services` folder. That folder should contain one file for each SPI interface. The file name must be equal to the interface's canonical name. The contents of each file should be a list of canonical names of implementing classes.
 
-## OSGi ##
+### OSGi ###
 To use OSGi services, the application must run in an OSGi container.
 
 All projects here use Bnd-annotations to define service implementations. Hence, only this approach is described below.
