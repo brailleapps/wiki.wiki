@@ -18,6 +18,7 @@
 * [[Coding|Coding]]
  * [[Project Overview|Overview-of-Brailleapps-projects]]
  * [[Building and Running|Building-and-Running]]
+ * [[Issue tracking|Issues]]
  * [[Documentation|Documentation]]
    * [[Badges|Badges]]
  * [[Versioning|Versioning]]
