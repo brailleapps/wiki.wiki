@@ -21,5 +21,6 @@
  * [[Documentation|Documentation]]
    * [[Badges|Badges]]
  * [[Versioning|Versioning]]
+* [[Offending Versions|Offending-versions]]
 * [[Future Direction|Future-Direction]]
 * [[Related Projects|Related-projects]]
