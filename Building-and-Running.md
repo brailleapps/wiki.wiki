@@ -22,7 +22,13 @@ Unit tests can performed by running
 ``gradlew check``
 
 ## Committing code ##
-If applicable, add unit tests to verify your changes and make sure that all unit tests pass before committing code to the project. Also, remember to enter a descriptive commit comment, describing the key aspects of your work.
+If applicable, add unit tests to verify your changes and make sure that all unit tests pass before committing code to the project. Most commits should add or update at least one unit test.
+
+Also, remember that every commit should:
+* build and test ok
+* use released dependencies only
+* have a descriptive comment, describing the key aspects of the change
+ 
 
 ## CI ##
 Continuous building is done with [[Travis CI|https://travis-ci.org/]]. The build status should be at the top of each project's README.md.
