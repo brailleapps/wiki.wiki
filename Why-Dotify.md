@@ -1,3 +1,5 @@
+Why invest in Dotify?
+
 # Java Based #
 Dotify is a pure Java framework which makes it suitable for various applications including workstations, servers and embedded systems without changes to the code. Run on a server today and embed the same code in a device tomorrow.
 
