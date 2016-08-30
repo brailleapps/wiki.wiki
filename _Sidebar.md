@@ -1,5 +1,6 @@
 * [[Welcome|Home]]
 * Background
+  * [[Why Dotify|Why-Dotify]]
   * [[Dotify History|Dotify-History]]
 * [[Core Objectives|Core-Objectives]]
 * [[Design|Design]]
