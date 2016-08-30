@@ -22,5 +22,10 @@ The image below shows the relevant components in isolation.
 
 ![https://docs.google.com/drawings/d/1HduCLj3bXulcgdDwWaHuAM4Pfx0SM4V91JtZ9xXq2HQ/pub?w=1014&h=468&dummy=.jpg](https://docs.google.com/drawings/d/1HduCLj3bXulcgdDwWaHuAM4Pfx0SM4V91JtZ9xXq2HQ/pub?w=1014&h=468&dummy=.jpg)
 
+### Post processing within scope ###
+The post processing step for PEF-files includes validating the output produced and optionally performing an additional conversion into an ASCII-braille file.
+
+![https://docs.google.com/drawings/d/1ScJRJP701i2Gpe5XsJ4HqEpuU6EUs8KHx6Vo7NX6kc0/pub?w=713&h=432&dummy=.jpg](https://docs.google.com/drawings/d/1ScJRJP701i2Gpe5XsJ4HqEpuU6EUs8KHx6Vo7NX6kc0/pub?w=713&h=432&dummy=.jpg)
+
 ### OBFL ###
 [OBFL](https://github.com/joeha480/obfl/wiki/Summary) also plays an important role in Dotify as it acts as a reference implementation for OBFL, but they are otherwise independent. Describing OBFL here helps avoid duplication when describing the other components.
