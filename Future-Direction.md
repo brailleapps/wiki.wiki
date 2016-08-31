@@ -52,7 +52,7 @@ Task options with appropriate descriptions should be available to users, so that
 
 # Work  not started #
 - Contracted braille (Swedish)
-- Support for a braille translation format (e.g. Liblouis table format)
+- Support for a braille translation format (e.g. [Liblouis table format](https://github.com/snaekobbi/liblouis-table-spec))
 - Support for additional languages
 - Task assembly
 - Non-standard hyphenation
