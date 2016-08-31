@@ -1,7 +1,6 @@
 * [[Welcome|Home]]
 * [[Core Objectives|Core-Objectives]]
 * [[Design|Design]]
- * [[Functional Overview|Functional-overview]]
  * [[Service Discovery|Service-discovery]]
  * [[About PEF|About-PEF]]
  * [[About OBFL|About-OBFL]]
