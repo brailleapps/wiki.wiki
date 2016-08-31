@@ -25,4 +25,5 @@
        * [[Hyphenator|Hyphenator]]
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
   * [[Future Direction|Future-Direction]]
+    * [[Liblouis translation tables|Liblouis-translation-tables]]
 * [[Related Projects|Related-projects]]
