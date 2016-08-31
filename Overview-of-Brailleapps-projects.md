@@ -1,4 +1,6 @@
 The following is a brief overview of projects. 
+
+![https://docs.google.com/drawings/pub?id=1QoXC4R7sVz0zGCYv5ueRgyCKg6OkTsg0NROhkKMToGo&w=1031&h=432&dummy=.jpg](https://docs.google.com/drawings/pub?id=1QoXC4R7sVz0zGCYv5ueRgyCKg6OkTsg0NROhkKMToGo&w=1031&h=432&dummy=.jpg)
  
 # Braille Utils #
 The goal of these projects is to provide core functionality needed to interact with PEF-files and to provide implementations for commonly used software/hardware related to PEF-files.
