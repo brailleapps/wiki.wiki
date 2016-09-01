@@ -44,7 +44,8 @@ The volume breaking improvements planned within the project are not finished. Vo
 [#93](https://github.com/brailleapps/dotify/issues/93),
 [#104](https://github.com/brailleapps/dotify/issues/104),
 [#180](https://github.com/brailleapps/dotify/issues/180),
-[#212](https://github.com/brailleapps/dotify/issues/212).
+[#212](https://github.com/brailleapps/dotify/issues/212),
+[#2](https://github.com/brailleapps/dotify.formatter.impl/issues/2).
 
 ## Task options ##
 Task options with appropriate descriptions should be available to users, so that functionality that already exist can be used. See
