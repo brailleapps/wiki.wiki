@@ -13,14 +13,17 @@ There are four main types of activities that should be supported:
 - Identify
 
 Note: Converting is the only type supported today, based on the properties available in the process of finding suitable parts.
+
 Caveats: There might be additional types not listed above. E.g. a no-op task which only produces a side effect, such as copying the intermediary result or uploading files to a server.
 
 ##Assumption 1##
 The file extension is sufficient to identify a file type.
+
 Caveats: Even under this assumption, there is still one case that needs solving. Many xml-formats have the same extension (xml), but it would be useful if one could provide an implementation for a specific xml-format in a separate bundle.
 
 ##Assumption 2##
 The item to identify is always a single file.
+
 Caveats: The item may be a fileset, with or without a known manifest or master file. The item might be a URL.
 
 ##Assumption 3##
