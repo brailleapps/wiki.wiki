@@ -71,8 +71,11 @@ Supporting more languages would make it a better production tool.
 
 ## Task assembly ##
 Assembling the task system is currently done manually, but the future direction should be that this should be done automatically, based on the specification of each individual task. See 
-[#123](https://github.com/brailleapps/dotify/issues/123)
-[#153](https://github.com/brailleapps/dotify/issues/153).
+[#123](https://github.com/brailleapps/dotify/issues/123), 
+[#153](https://github.com/brailleapps/dotify/issues/153),
+[#2](https://github.com/brailleapps/dotify.task-api/issues/2)
+and
+[[this wiki page|Dynamic-Task-Assembly]].
 
 ## Non-standard hyphenation ##
 Support for non-standard hyphenation is already supported in some parts of the system, but it is not yet supported by the hyphenation library texhyphj nor by OBFL.
