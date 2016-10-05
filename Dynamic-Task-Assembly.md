@@ -7,11 +7,11 @@ This is a preliminary list of design considerations.
 
 ##Assumption 0##
 There are five main types of activities that should be supported:
-- Convert
-- Enhance
-- Fix
-- Verify
-- Identify
+- Identify `?>`
+- Verify `!>`
+- Fix `~>`
+- Enhance `+>`
+- Convert `->`
 
 Note: Converting is the only type supported today, based on the properties available in the process of finding suitable parts.
 
@@ -69,15 +69,15 @@ A shorter path is preferred over a longer one, except in the identification phas
 ###Example###
 A shorter path might yield an inferior result in the identification phase. 
 
-```file ?-> xml !-> xml -> obfl``` 
+```file ?> xml !> xml -> obfl``` 
 
 would be shorter than
  
-```file ?-> xml ?-> dtbook !-> dtbook -> obfl```
+```file ?> xml ?> dtbook !> dtbook -> obfl```
 
 but would not be as good as the latter.
 
-In this example, ?-> indicates identifying, !-> indicates verifying and -> indicates converting.
+In this example, ?> indicates identifying, !> indicates verifying and -> indicates converting.
 
 ##Rule 4##
 A part that fails, fails the process.
