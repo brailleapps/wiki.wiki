@@ -6,9 +6,10 @@ Adding a dynamic task assembly system to Dotify would greatly improve its flexib
 This is a preliminary list of design considerations. 
 
 ##Assumption 0##
-There are four main types of activities that should be supported:
+There are five main types of activities that should be supported:
 - Convert
 - Enhance
+- Fix
 - Verify
 - Identify
 
@@ -43,6 +44,15 @@ A suitable process is as follows:
 - Validate the output (optional, default is on)
 
 Caveats: Some identification processes requires detailed processing, pretty much identical to the actual transformation that is to be done if successful. The same can be said about validation. In many cases it would be wasteful to perform the same operations several times. Perhaps a part can include several of these types in one.
+
+## Enhance ##
+Properties of the enhance type:
+- Inclusion of an enhance part in a path is always optional
+- Inclusion of an enhance part is qualified for inclusion by input format _and_ specific keys and/or key-value combinations
+- Enhancements are included in an arbitrary order
+- Enhancements cannot be required by other parts
+- Enhancements cannot make any assumptions about the state of the input except for its identity and validity
+- An enhance part should be designed so that chaining the part any number of times directly after each other yields the same result as including the part only once.
 
 #Evaluation Rules#
 This section outlines a preliminary set of evaluation rules.
