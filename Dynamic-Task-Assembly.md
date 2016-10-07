@@ -79,5 +79,6 @@ but would not be as good as the latter.
 
 In this example, ?> indicates identifying, !> indicates verifying and -> indicates converting.
 
-##Rule 4##
-A part that fails, fails the process.
+##Rule 4 - Failing ##
+- If a part of type verify, enhance or convert fails, the process fails.
+- If a part of type identify or fix fails, other parts may be tried with the same input.
