@@ -60,7 +60,7 @@ This section outlines a preliminary set of evaluation rules.
 ##Rule 1##
 A path may only revisit a part if it's a read-only part.
 
-##Rule 2##
+##Rule 2 - Terminating ##
 A path that is successfully completed ends the process.
 
 ##Rule 3##
@@ -81,4 +81,4 @@ In this example, ?> indicates identifying, !> indicates verifying and -> indicat
 
 ##Rule 4 - Failing ##
 - If a part of type verify, enhance or convert fails, the process fails.
-- If a part of type identify or fix fails, other parts may be tried with the same input.
+- If a part of type identify or fix fails, other viable parts may be tried with the same input.
