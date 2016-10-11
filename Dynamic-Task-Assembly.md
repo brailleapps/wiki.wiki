@@ -38,7 +38,7 @@ The basic process should be as follows:
 - Transforming phase [a combination of enhancers (E) and converters (C) matching `(E*C)+E*`]
 - Result validation
 
-In the above process, validation is explicitly included before the source has been altered by the system and at the very end where a result is delivered by the system. Source validation is relevant to the user, as it can be used to avoid potential problems before they enter the system. Result validation is relevant to the user, who might want to know that the result is flawed. In addition to this, validation can also be performed between each of the transformation steps. This can however be time consuming and of limited value to the user.
+In the above process, validation is explicitly included before the source has been altered by the system and at the very end where a result is delivered to the user. Source validation is relevant to the user, as it can be used to avoid potential problems before they enter the system. Result validation is relevant to the user, who might want to know that the result is flawed. In addition to this, validation can also be performed between each of the transformation steps. This can however be time consuming and of limited value to the user.
 
 Caveats: Some identification processes requires detailed processing, pretty much identical to the actual transformation that is to be done if successful. The same can be said about validation. In many cases it would be wasteful to perform the same operations several times. Perhaps a part can include several of these types in one.
 
