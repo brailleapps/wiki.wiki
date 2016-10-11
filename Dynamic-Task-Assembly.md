@@ -10,10 +10,11 @@ Converting and enhancing are the only types supported today, but there are sever
 - Identify `?>`
 - Verify `!>`
 - Fix `~>`
+- Tap `^>`
 - Enhance `+>`
 - Convert `->`
 
-There might be additional types not listed above. E.g. a no-op task which only produces a side effect, such as copying the intermediary result or uploading files to a server.
+There might be additional types not listed above. 
 
 ### Identify ###
 ####Assumption 1####
@@ -41,6 +42,15 @@ Properties of the enhance type:
 - Enhancements cannot be required by other parts
 - Enhancements cannot make any assumptions about the state of the input except for its identity and validity
 - An enhancer should be designed so that chaining the part any number of times directly after each other yields the same result as including the part only once.
+
+###Tap###
+Tap is a read-only task which produces a side effect, such as copying the intermediary result or uploading files to a server.
+
+Properties of the tap type:
+- Inclusion of a tap in a path is always optional
+- A tap is qualified for inclusion by input format _and_ specific keys and/or key-value combinations supplied by the user
+
+Caveats: The location of the tap could be important (that is to say, before or after enhancements), but could perhaps be configurable (first/last).
 
 ##Phases##
 The basic process should be as follows:
