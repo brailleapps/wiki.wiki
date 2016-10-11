@@ -5,17 +5,42 @@ Adding a dynamic task assembly system to Dotify would greatly improve its flexib
 #Design#
 This is a preliminary list of design considerations. 
 
-##Assumption 0##
-There are five main types of activities that should be supported:
+##Task Types##
+Converting and enhancing are the only types supported today, but there are several main types of activities that should be supported:
 - Identify `?>`
 - Verify `!>`
 - Fix `~>`
 - Enhance `+>`
 - Convert `->`
 
-Note: Converting is the only type supported today, based on the properties available in the process of finding suitable parts.
+There might be additional types not listed above. E.g. a no-op task which only produces a side effect, such as copying the intermediary result or uploading files to a server.
 
-Caveats: There might be additional types not listed above. E.g. a no-op task which only produces a side effect, such as copying the intermediary result or uploading files to a server.
+### Convert ###
+Properties of the convert type:
+- Inclusion of a converter in a path is determined by its usefulness in reaching the target format
+- Converters are included in the order required by input and target format
+- Converters can assume that the input is correctly identified and validated
+- Converters should return a valid result of the specified format
+
+### Enhance ###
+Properties of the enhance type:
+- Inclusion of an enhancer in a path is always optional
+- Inclusion of an enhancer is qualified for inclusion by input format _and_ specific keys and/or key-value combinations
+- Enhancements are included in an arbitrary order
+- Enhancements cannot be required by other parts
+- Enhancements cannot make any assumptions about the state of the input except for its identity and validity
+- An enhancer should be designed so that chaining the part any number of times directly after each other yields the same result as including the part only once.
+
+##Phases##
+The basic process should be as follows:
+- Identifying phase [one or more parts that identify the material to the greatest detail possible]
+- Source validation
+- Transforming phase [a combination of enhancers (E) and converters (C) matching `(E*C)+E*`]
+- Result validation
+
+In the above process, validation is explicitly included before the source has been altered by the system and at the very end where a result is delivered by the system. Source validation is relevant to the user, as it can be used to avoid potential problems before they enter the system. Result validation is relevant to the user, who might want to know that the result is flawed. In addition to this, validation can also be performed between each of the transformation steps. This can however be time consuming and of limited value to the user.
+
+Caveats: Some identification processes requires detailed processing, pretty much identical to the actual transformation that is to be done if successful. The same can be said about validation. In many cases it would be wasteful to perform the same operations several times. Perhaps a part can include several of these types in one.
 
 ##Assumption 1##
 The file extension is sufficient to identify a file type.
@@ -35,24 +60,6 @@ User provided arguments can be used to toggle optional steps (e.g. validating an
 
 ##Assumption 5##
 A validation of a source should be an optional hardwired part following the identification phase. A validation of the end result should be implied (should always be attempted). 
-
-##Assumption 6##
-A suitable process is as follows:
-- Identifying phase [one or more parts that identify the material to the greatest detail possible]
-- Validate the input (optional, default is off)
-- Transforming phase [a mix of validation, transformation, enhancing]
-- Validate the output (optional, default is on)
-
-Caveats: Some identification processes requires detailed processing, pretty much identical to the actual transformation that is to be done if successful. The same can be said about validation. In many cases it would be wasteful to perform the same operations several times. Perhaps a part can include several of these types in one.
-
-## Enhance ##
-Properties of the enhance type:
-- Inclusion of an enhance part in a path is always optional
-- Inclusion of an enhance part is qualified for inclusion by input format _and_ specific keys and/or key-value combinations
-- Enhancements are included in an arbitrary order
-- Enhancements cannot be required by other parts
-- Enhancements cannot make any assumptions about the state of the input except for its identity and validity
-- An enhance part should be designed so that chaining the part any number of times directly after each other yields the same result as including the part only once.
 
 #Evaluation Rules#
 This section outlines a preliminary set of evaluation rules.
