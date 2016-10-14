@@ -37,3 +37,8 @@ To facilitate continuous building, it is desired to only produce one artifact (j
 
 ## Publishing artifacts ##
 Artifacts should be automatically uploaded to Sonatype by Travis. Snapshot versions are subsequently available for use in other projects. Release versions require manual releasing using an appropriately configured Sonatype account. 
+
+## Documenting releases ##
+Document the release by adding a release note. The following git command can be used to get information about the release:
+`git log --pretty=format:%s LastRelease..ThisRelease`
+
