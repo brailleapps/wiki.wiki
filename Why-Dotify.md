@@ -13,7 +13,7 @@ Dotify has been designed for high-volume, automated use from the very beginning,
 ## Designed for High Quality Braille ##
 Dotify does not compromise with braille quality in order to fit a set of predetermined design restrictions. If a feature is required for a locale, we aim to make it possible to implement. Dotify does not tell you what good Braille should be like.
 
-## User focused APIs ##
+## User Focused APIs ##
 All APIs that might be exposed to users have been designed to provide sufficient user oriented information, such as name, description and accepted values.
 
 ## Well Defined Interfaces ##
