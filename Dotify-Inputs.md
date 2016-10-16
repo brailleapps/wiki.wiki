@@ -1,6 +1,13 @@
 # Input formats #
 ## DTBook ##
 DTBook is currently the main input format.
+
+## Epub 3 ##
+Epub 3 is supported as an input format.
+
+## HTML ##
+HTML is supported as an input format, but it must be wellformed XML, meaning that not all HTML will be accepted, even if it is technically valid HTML.
+
 ## OBFL ##
 OBFL is the format used in Dotify to express the formatting.
 ## XML ##
