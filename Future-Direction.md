@@ -59,6 +59,7 @@ The volume breaking improvements planned within the project are not finished. Vo
 - Non-standard hyphenation
 - Braille CSS
 - Editing
+- Java 9
 
 ## Contracted braille ##
 Support for contracted braille was part of the original plan, but is still not started.
@@ -86,11 +87,13 @@ The support for Braille CSS that was developed in the project should also be mad
 ## Editing ##
 Adding support for an interactive braille editor is within reach, but requires a significant amount of work.
 
+## Java 9 ##
+Java 9 will be highly relevant to the brailleapps projects, as Java 9 introduces a technology complementary to SPI and OSGi, possibly superseding one or both of the current technologies.
+
 # Future ideas #
 - Standalone GUI for Dotify
 - CSS support
 - Mathematics
-- Java 9
 
 ## Standalone GUI for Dotify ##
 A standalone GUI for Dotify based on the same technology as Easy Embossing Utility, but with less focus on embossing and more focus on supporting the full range of tools in Dotify/Braille Utils. The preview functionality should remain an important part of the new application.
@@ -100,6 +103,3 @@ A braille friendly interpretation of standard CSS instructions would enable user
 
 ## Mathematics ##
 Support for mathematics would complete the Dotify feature set.
-
-## Java 9 ##
-Java 9 will be highly relevant to the brailleapps projects, as Java 9 introduces a technology complementary to SPI and OSGi, possibly superseding one or both of the current technologies.
