@@ -1,5 +1,5 @@
 # Introduction #
-The Braille in Daisy Pipeline 2 project is completed. A new system, in part based on Dotify, is now available in the Daisy Pipeline 2. During the course of the project, several new features have been implemented and many parts of the system have been changed. Some of the [goals set for Dotify](https://github.com/brailleapps/dotify/wiki/FutureDirection) in the spring of 2015 have been fulfilled, others have yet to be realized.
+The Braille in Daisy Pipeline 2 project is completed. A new system, in part based on Dotify, is now available in the Daisy Pipeline 2. During the course of the project, several new features have been implemented and many parts of the system have been changed. Some of the goals set for Dotify in the spring of 2015 have been fulfilled, others have yet to be realized.
 
 # Things to improve #
 - Validation
@@ -70,7 +70,7 @@ Support for a braille translation format would make it easier to add new languag
 Supporting more languages would make it a better production tool.
 
 ## Task assembly ##
-Assembling the task system is currently done manually, but the future direction should be that this should be done automatically, based on the specification of each individual task. See 
+Assembling the task system should be done automatically, based on the specification of each individual task. [STARTED] See 
 [#123](https://github.com/brailleapps/dotify/issues/123), 
 [#153](https://github.com/brailleapps/dotify/issues/153),
 [#2](https://github.com/brailleapps/dotify.task-api/issues/2)
@@ -90,6 +90,7 @@ Adding support for an interactive braille editor is within reach, but requires a
 - Standalone GUI for Dotify
 - CSS support
 - Mathematics
+- Java 9
 
 ## Standalone GUI for Dotify ##
 A standalone GUI for Dotify based on the same technology as Easy Embossing Utility, but with less focus on embossing and more focus on supporting the full range of tools in Dotify/Braille Utils. The preview functionality should remain an important part of the new application.
@@ -99,3 +100,6 @@ A braille friendly interpretation of standard CSS instructions would enable user
 
 ## Mathematics ##
 Support for mathematics would complete the Dotify feature set.
+
+## Java 9 ##
+Java 9 will be highly relevant to the brailleapps projects, as Java 9 introduces a technology complementary to SPI and OSGi, possibly superseding one or both of the current technologies.
