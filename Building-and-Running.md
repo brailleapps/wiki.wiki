@@ -13,7 +13,7 @@ If a build needs files to complete its task, they can be placed in a `build-reso
 
 Note: Some files related to the build process might still be placed in an `ant-build` directory.
 
-## IDE ##
+## IDEs ##
 Files for Eclipse Mars exist in the repository. __Note however, that these files are not updated anymore__.
 
 Changes to these files should not be committed. Therefore, it is recommended that you exclude these files from showing up as changed with the following commands:
@@ -44,7 +44,7 @@ Continuous building is done with [[Travis CI|https://travis-ci.org/]]. The build
 To facilitate continuous building, it is desired to only produce one artifact (jar) per project.
 
 ## Publishing artifacts ##
-Artifacts should be automatically uploaded to Sonatype by Travis. Snapshot versions are subsequently available for use in other projects. Release versions require manual releasing using an appropriately configured Sonatype account. 
+Artifacts are automatically uploaded to Sonatype by Travis. Snapshot versions are automatically available for use in other projects after a couple of minutes. Release versions are automatically uploaded to the Sonatype staging area, but require manual closing/releasing by an authorized Sonatype user (typically, the user must be authorized for the group-id `org.daisy`, see [this issue](https://issues.sonatype.org/browse/OSSRH-3714) in the Sonatype Issue Tracker).
 
 ## Documenting releases ##
 Document the release by adding a release note. The following git command can be used to get information about the release:
