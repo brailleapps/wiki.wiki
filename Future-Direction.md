@@ -28,8 +28,9 @@ Tables have been implemented, but could be improved. Speed could be improved by 
 [#186](https://github.com/brailleapps/dotify/issues/186).
 
 ## Epub/html ##
-Only the very fundamentals of epub/html support exists. The layout of epub is far inferior to that of DTBook. Only valid XHTML can be used. See 
-[#197](https://github.com/brailleapps/dotify/issues/197).
+<del>Only the very fundamentals of epub/html support exists. The layout of epub is far inferior to that of DTBook. See [#197](https://github.com/brailleapps/dotify/issues/197).</del> [DONE]
+
+Only valid XHTML can be used.
 
 ## XML data ##
 There are some restrictions in the handling of XML data that, while not urgent, can cause some problems in the long run, and should be resolved. Also, the code should be cleaned up. See
