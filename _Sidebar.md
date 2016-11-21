@@ -14,7 +14,7 @@
  * [[Documentation|Documentation]]
     * [[Badges|Badges]]
  * [[Versioning|Versioning]]
-   * [[Offending Versions|Offending-versions]]
+* [[Offending Versions|Offending-versions]]
 * Dotify
   * [[Why Dotify|Why-Dotify]]
   * [[Dotify History|Dotify-History]]
@@ -29,4 +29,3 @@
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
   * [[Future Direction|Future-Direction]]
     * [[Liblouis translation tables|Liblouis-translation-tables]]
-* [[Related Projects|Related-projects]]
