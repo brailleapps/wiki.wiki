@@ -9,6 +9,7 @@
  * [[IDE support|IDE-support]]
  * [[Building and Running|Building-and-Running]]
  * [[Issue tracking|Issues]]
+ * [[Publishing Artifacts|Publishing-Artifacts]]
  * [[Documentation|Documentation]]
     * [[Documenting Releases|Documenting-releases]]
     * [[Badges|Badges]]
