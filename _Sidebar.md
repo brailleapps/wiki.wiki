@@ -6,6 +6,7 @@
  * [[About OBFL|About-OBFL]]
 * [[Coding|Coding]]
  * [[Project Overview|Overview-of-Brailleapps-projects]]
+ * [[IDE support|IDE-support]]
  * [[Building and Running|Building-and-Running]]
  * [[Issue tracking|Issues]]
  * [[Documentation|Documentation]]
