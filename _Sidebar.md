@@ -11,7 +11,6 @@
  * [[Issue tracking|Issues]]
  * [[Committing Code|Committing-Code]]
  * [[Publishing Artifacts|Publishing-Artifacts]]
-    * [[Documenting Releases|Documenting-releases]]
  * [[Documentation|Documentation]]
     * [[Badges|Badges]]
  * [[Versioning|Versioning]]
