@@ -1,0 +1,2 @@
+
+Artifacts are automatically uploaded to Sonatype by Travis. Snapshot versions are automatically available for use in other projects after a couple of minutes. Release versions are automatically uploaded to the Sonatype staging area, but require manual closing/releasing by an authorized Sonatype user (typically, the user must be authorized for the group-id `org.daisy`, see [this issue](https://issues.sonatype.org/browse/OSSRH-3714) in the Sonatype Issue Tracker).
