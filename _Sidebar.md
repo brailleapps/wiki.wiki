@@ -15,17 +15,24 @@
     * [[Badges|Badges]]
  * [[Versioning|Versioning]]
 * [[Offending Versions|Offending-versions]]
-* Dotify
-  * [[Why Dotify|Why-Dotify]]
-  * [[Dotify History|Dotify-History]]
-  * [[Design|Dotify-Design]]
-    * [[Inputs|Dotify-Inputs]]
-    * [[Outputs|Dotify-Outputs]]
-    * [[Components|Dotify-Components]]
-       * [[Source Format Interpreter|Source-format-interpreter]]
-       * [[Formatter|Formatter]]
-       * [[Translator|Translator]]
-       * [[Hyphenator|Hyphenator]]
-    * [[Points of Interaction|Dotify-Points-of-Interaction]]
-  * [[Future Direction|Future-Direction]]
-    * [[Liblouis translation tables|Liblouis-translation-tables]]
+
+
+<hr>
+
+
+__Dotify__
+
+
+* [[Why Dotify|Why-Dotify]]
+* [[Dotify History|Dotify-History]]
+* [[Design|Dotify-Design]]
+  * [[Inputs|Dotify-Inputs]]
+  * [[Outputs|Dotify-Outputs]]
+  * [[Components|Dotify-Components]]
+     * [[Source Format Interpreter|Source-format-interpreter]]
+     * [[Formatter|Formatter]]
+     * [[Translator|Translator]]
+     * [[Hyphenator|Hyphenator]]
+  * [[Points of Interaction|Dotify-Points-of-Interaction]]
+* [[Future Direction|Future-Direction]]
+  * [[Liblouis translation tables|Liblouis-translation-tables]]
