@@ -13,17 +13,6 @@ If a build needs files to complete its task, they can be placed in a `build-reso
 
 Note: Some files related to the build process might still be placed in an `ant-build` directory.
 
-## IDEs ##
-Files for Eclipse Mars exist in the repository. __Note however, that these files are not updated anymore__.
-
-Changes to these files should not be committed. Therefore, it is recommended that you exclude these files from showing up as changed with the following commands:
-```
-git update-index --skip-worktree .project
-git update-index --skip-worktree .classpath 
-```
-
-__Files specific to other IDEs (not already committed to the repository) should be added to .gitignore.__
-
 ## Testing ##
 Unit tests can performed by running 
 
