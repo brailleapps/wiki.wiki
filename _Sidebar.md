@@ -9,7 +9,7 @@
  * [[IDE support|IDE-support]]
  * [[Building and Running|Building-and-Running]]
  * [[Issue tracking|Issues]]
- * [[Committing-Code|Committing Code]]
+ * [[Committing Code|Committing-Code]]
  * [[CI|CI]]
  * [[Publishing Artifacts|Publishing-Artifacts]]
  * [[Documentation|Documentation]]
