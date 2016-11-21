@@ -7,7 +7,7 @@
 * [[Coding|Coding]]
  * [[Project Overview|Overview-of-Brailleapps-projects]]
  * [[IDE support|IDE-support]]
- * [[Building and Running|Building-and-Running]]
+ * [[Building and Testing|Building-and-Testing]]
  * [[Issue tracking|Issues]]
  * [[Committing Code|Committing-Code]]
  * [[Publishing Artifacts|Publishing-Artifacts]]
