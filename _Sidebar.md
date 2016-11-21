@@ -10,6 +10,7 @@
  * [[Building and Running|Building-and-Running]]
  * [[Issue tracking|Issues]]
  * [[Documentation|Documentation]]
+   * [[Documenting Releases|Documenting-releases]]
    * [[Badges|Badges]]
  * [[Versioning|Versioning]]
    * [[Offending Versions|Offending-versions]]
