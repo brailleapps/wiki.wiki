@@ -1,6 +1,8 @@
-These following artifacts breaks semantic versioning (are backwards incompatible):
+These following artifacts breaks semantic versioning:
 
-* dotify.hyphenator:2.0.0 - package versions used are identical to those in 1.x.y releases
-* dotify.translator:2.0.0 - package versions used are identical to those in 1.x.y releases
-* dotify.common:2.0.0 - package versions used are identical to those in 1.x.y releases
 * dotify.api:2.0.0 - package versions used are identical to those in 1.x.y releases
+* dotify.common:2.0.0 - package versions used are identical to those in 1.x.y releases
+* dotify.hyphenator.impl:2.0.0 - package versions used are identical to those in 1.x.y releases
+* dotify.hyphenator.impl:2.0.1 - incorrect API range allows use of this package with possibly incompatible API versions
+* dotify.text.impl:2.0.0 - incorrect API range allows use of this package with possibly incompatible API versions
+* dotify.translator.impl:2.0.0 - package versions used are identical to those in 1.x.y releases
