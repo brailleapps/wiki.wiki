@@ -56,7 +56,7 @@ The volume breaking improvements planned within the project are not finished. Vo
 - Contracted braille (Swedish)
 - Support for a braille translation format (e.g. [Liblouis table format](https://github.com/snaekobbi/liblouis-table-spec))
 - Support for additional languages
-- Task assembly
+- <del>Task assembly</del>
 - Non-standard hyphenation
 - Braille CSS
 - Editing
@@ -72,12 +72,12 @@ Support for a braille translation format would make it easier to add new languag
 Supporting more languages would make it a better production tool.
 
 ## Task assembly ##
-Assembling the task system should be done automatically, based on the specification of each individual task. [STARTED] See 
+<del>Assembling the task system should be done automatically, based on the specification of each individual task. [DONE] See 
 [#123](https://github.com/brailleapps/dotify/issues/123), 
 [#153](https://github.com/brailleapps/dotify/issues/153),
 [#2](https://github.com/brailleapps/dotify.task-api/issues/2)
 and
-[[this wiki page|Dynamic-Task-Assembly]].
+the [Task API wiki](https://github.com/brailleapps/dotify.task-api/wiki).</del>
 
 ## Non-standard hyphenation ##
 Support for non-standard hyphenation is already supported in some parts of the system, but it is not yet supported by the hyphenation library texhyphj nor by OBFL.
