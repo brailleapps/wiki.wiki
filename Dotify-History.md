@@ -6,3 +6,5 @@ Time went by, and when the moment came to develop these ideas, the _Braille In D
 For the sake of collaboration, the code for Dotify was kept in the Daisy Pipeline repository as a so called _transformer_. However, we later realized that the code had grown far beyond the scope of a simple transformer, and moved the code to Google code in early 2011 (shortly after the system was dubbed **Dotify**). In the spring of 2015, the code was moved again - this time to GitHub.
 
 The legacy of the days as a Daisy Pipeline transformer were for a long time evident in the use of the org.daisy.util package, but it too were replaced when integration with Daisy Pipeline 2 started in 2015.
+
+In February 2017, the Braille Utils CLI were merged into the Dotify CLI.
