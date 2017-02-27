@@ -8,7 +8,7 @@ The goal of these projects is to provide core functionality needed to interact w
 All projects in this section originated from the now archived project [brailleutils](https://github.com/brailleapps/brailleutils).
 
 ## Applications ##
-- [braille-utils-cli](https://github.com/brailleapps/braille-utils-cli)
+The Braille Utils application has merged with the Dotify application, see below.
 
 ## APIs ##
 - [braille-utils.api](https://github.com/brailleapps/braille-utils.api)
@@ -59,3 +59,9 @@ The following projects do not contain any code.
 - [wiki](https://github.com/brailleapps/wiki)
 - [issues](https://github.com/brailleapps/issues)
 - [brailleapps.github.io](https://github.com/brailleapps/brailleapps.github.io)
+
+# Archived projects #
+The following projects have been archived and are not developed anymore.
+- [braille-utils-cli](https://github.com/brailleapps/braille-utils-cli)
+- [brailleutils](https://github.com/brailleapps/brailleutils)
+- [dotify](https://github.com/brailleapps/dotify)
