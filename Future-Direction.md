@@ -1,6 +1,8 @@
 # Introduction #
 The Braille in Daisy Pipeline 2 project is completed. A new system, in part based on Dotify, is now available in the Daisy Pipeline 2. During the course of the project, several new features have been implemented and many parts of the system have been changed. Some of the goals set for Dotify in the spring of 2015 have been fulfilled, others have yet to be realized.
 
+Things below that have been crossed out or marked with a progress indicator are changes made since the project ended.
+
 # Things to improve #
 - Validation
 - Error messages
@@ -11,7 +13,7 @@ The Braille in Daisy Pipeline 2 project is completed. A new system, in part base
 - Task options
 
 ## Validation ##
-In the DP2 environment, the input and output files are not validated, making the process of detecting errors in the input or in the conversion slower.
+In the DP2 environment, the input and output files are not validated, making the process of detecting errors in the input or in the conversion slower. See [dotify.task-api#7](https://github.com/brailleapps/dotify.task-api/issues/7) for way to implement this.
 
 ## Error messages ##
 Error messages in the DP2 environment are not as good as they could be.
@@ -39,7 +41,7 @@ There are some restrictions in the handling of XML data that, while not urgent, 
 [#181](https://github.com/brailleapps/dotify/issues/181).
 
 ## Volume breaking ##
-The volume breaking improvements planned within the project are not finished. Volume breaking isn't as robust as it could be, as it requires the number of volumes to be within one of the minimum possible value. Also, the moving of block content off a sheet and onto the next one if a break occurs has not been implemented. See
+The volume breaking improvements planned within the project are not finished. Moving of block content off a sheet and onto the next one if a break occurs has not been implemented. See
 [#6](https://github.com/brailleapps/dotify/issues/6),
 [#61](https://github.com/brailleapps/dotify/issues/61),
 [#93](https://github.com/brailleapps/dotify/issues/93),
@@ -86,7 +88,7 @@ Support for non-standard hyphenation is already supported in some parts of the s
 The support for Braille CSS that was developed in the project should also be made available in standalone Dotify.
 
 ## Editing ##
-Adding support for an interactive braille editor is within reach, but requires a significant amount of work.
+Adding support for an interactive braille editor is within reach, but requires a significant amount of work. [PLANNED]
 
 ## Java 9 ##
 Java 9 will be highly relevant to the brailleapps projects, as Java 9 introduces a technology complementary to SPI and OSGi, possibly superseding one or both of the current technologies.
@@ -97,7 +99,7 @@ Java 9 will be highly relevant to the brailleapps projects, as Java 9 introduces
 - Mathematics
 
 ## Standalone GUI for Dotify ##
-A standalone GUI for Dotify based on the same technology as Easy Embossing Utility, but with less focus on embossing and more focus on supporting the full range of tools in Dotify/Braille Utils. The preview functionality should remain an important part of the new application.
+A standalone GUI for Dotify based on the same technology as Easy Embossing Utility, but with less focus on embossing and more focus on supporting the full range of tools in Dotify/Braille Utils. The preview functionality should remain an important part of the new application. [STARTED]
 
 ## CSS support ##
 A braille friendly interpretation of standard CSS instructions would enable users to easily convert any xml based document.
