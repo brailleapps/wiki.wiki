@@ -29,6 +29,10 @@ All the projects in this section as well as the Developer Tools section below or
 
 ## Applications ##
 - [dotify-cli](https://github.com/brailleapps/dotify-cli)
+- [dotify-studio](https://github.com/brailleapps/dotify-studio)
+
+## Distributions ##
+- [dotify-studio-installer](https://github.com/brailleapps/dotify-studio-installer)
 
 ## APIs ##
 - [dotify.api](https://github.com/brailleapps/dotify.api)
@@ -55,7 +59,6 @@ All the projects in this section as well as the Developer Tools section below or
 
 # Other #
 The following projects do not contain any code.
-
 - [wiki](https://github.com/brailleapps/wiki)
 - [issues](https://github.com/brailleapps/issues)
 - [brailleapps.github.io](https://github.com/brailleapps/brailleapps.github.io)
@@ -65,3 +68,4 @@ The following projects have been archived and are not developed anymore.
 - [braille-utils-cli](https://github.com/brailleapps/braille-utils-cli)
 - [brailleutils](https://github.com/brailleapps/brailleutils)
 - [dotify](https://github.com/brailleapps/dotify)
+- [e2u](https://github.com/brailleapps/e2u)
