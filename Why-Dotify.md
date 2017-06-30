@@ -1,4 +1,4 @@
-#Why invest in Dotify?#
+# Why use Dotify? #
 
 In one sentence - Dotify is perhaps the world's most advanced braille production system, it is easy to use and easy for developers to extend.
 
