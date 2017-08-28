@@ -1,12 +1,5 @@
-- Validation [STARTED]
-- Error messages
-- Tables
-- Epub/html
-- XML data
-- Volume breaking
-- Dotify Studio
-
-## Validation ##
+# From the Daisy Pipeline 2 project #
+## Validation [STARTED] ##
 In the DP2 environment, the input and output files are not validated, making the process of detecting errors in the input or in the conversion slower. See [dotify.task-api#7](https://github.com/brailleapps/dotify.task-api/issues/7) for way to implement this.
 
 ## Error messages ##
@@ -41,6 +34,10 @@ The volume breaking improvements planned within the project are not finished. Mo
 [#104](https://github.com/brailleapps/dotify/issues/104),
 [#180](https://github.com/brailleapps/dotify/issues/180).
 
+## Contracted braille ##
+Support for Swedish contracted braille was part of the original plan, but is still not started.
+
+# Other #
 ## Dotify Studio ##
 Dotify Studio is the most ambitions implementation of the brailleapps apis yet, but so far it doesn't support the full range of tools found in Dotify/Braille Utils. See
 [#33](https://github.com/brailleapps/dotify-studio/issues/33), 
