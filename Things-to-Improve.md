@@ -4,6 +4,7 @@
 - Epub/html
 - XML data
 - Volume breaking
+- Dotify Studio
 
 ## Validation ##
 In the DP2 environment, the input and output files are not validated, making the process of detecting errors in the input or in the conversion slower. See [dotify.task-api#7](https://github.com/brailleapps/dotify.task-api/issues/7) for way to implement this.
@@ -39,3 +40,8 @@ The volume breaking improvements planned within the project are not finished. Mo
 [#93](https://github.com/brailleapps/dotify/issues/93),
 [#104](https://github.com/brailleapps/dotify/issues/104),
 [#180](https://github.com/brailleapps/dotify/issues/180).
+
+## Dotify Studio ##
+Dotify Studio is the most ambitions implementation of the brailleapps apis yet, but so far it doesn't support the full range of tools found in Dotify/Braille Utils. See
+[#33](https://github.com/brailleapps/dotify-studio/issues/33), 
+[#36](https://github.com/brailleapps/dotify-studio/issues/36).
