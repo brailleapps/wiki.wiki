@@ -9,6 +9,8 @@ __This feature is critical for wide adoption.__
 ## Support for a braille translation format ##
 Support for a braille translation format would make it easier to add new languages and is a missing piece in the suite of specifications, e.g. [Liblouis table format](https://github.com/snaekobbi/liblouis-table-spec).
 
+__This feature is important for wide adoption.__
+
 # Support for non XML-compliant HTML #
 Most HTML-documents are not XML-compliant. This is to be expected, as most versions of HTML aren't based on XML. However, Dotify requires XML-compliant HTML (i.e. XHTML) which is most common in XML-based work flows.
 
@@ -22,6 +24,8 @@ __This feature is useful for wide adoption.__
 
 ## Braille CSS ##
 Support for Braille CSS that was developed in the [Braille in Daisy Pipeline 2 project](https://github.com/snaekobbi) should also be made available in standalone Dotify.
+
+__This feature is important for braille producers.__
 
 # Editing #
 Adding support for an interactive braille editor is within reach, but requires a significant amount of work.
