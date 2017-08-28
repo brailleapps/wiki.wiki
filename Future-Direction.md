@@ -2,8 +2,7 @@
 This document contains and overview of future plans and current progress. Strike through text is used to indicate recent changes, most often when something has been completed.
 
 # Table of Contents #
-- Contracted braille (Swedish)
-- Support for a braille translation format (e.g. [Liblouis table format](https://github.com/snaekobbi/liblouis-table-spec))
+- Support for a braille translation format
 - Support for additional languages
 - Non-standard hyphenation
 - Braille CSS
@@ -12,11 +11,8 @@ This document contains and overview of future plans and current progress. Strike
 - CSS support
 - Mathematics
 
-# Contracted braille #
-Support for contracted braille was part of the original plan, but is still not started.
-
 # Support for a braille translation format #
-Support for a braille translation format would make it easier to add new languages and is a missing piece in the suite of specifications.
+Support for a braille translation format would make it easier to add new languages and is a missing piece in the suite of specifications, e.g. [Liblouis table format](https://github.com/snaekobbi/liblouis-table-spec).
 
 # Support for additional languages #
 Supporting more languages would make it a better production tool.
