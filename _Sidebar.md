@@ -34,6 +34,6 @@ __Dotify__
      * [[Translator|Translator]]
      * [[Hyphenator|Hyphenator]]
   * [[Points of Interaction|Dotify-Points-of-Interaction]]
-* [[Things to Improve|Things-to-Improve]
+* [[Things to Improve|Things-to-Improve]]
 * [[Future Direction|Future-Direction]]
   * [[Liblouis translation tables|Liblouis-translation-tables]]
