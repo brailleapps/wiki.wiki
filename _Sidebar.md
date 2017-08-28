@@ -14,8 +14,6 @@
   * [[Documentation|Documentation]]
     * [[Badges|Badges]]
   * [[Versioning|Versioning]]
-* [[Offending Versions|Offending-versions]]
-
 
 <hr>
 
@@ -34,6 +32,8 @@ __Dotify__
      * [[Translator|Translator]]
      * [[Hyphenator|Hyphenator]]
   * [[Points of Interaction|Dotify-Points-of-Interaction]]
-* [[Things to Improve|Things-to-Improve]]
-* [[Future Direction|Future-Direction]]
-  * [[Liblouis translation tables|Liblouis-translation-tables]]
+* [[Offending Versions|Offending-versions]]
+* Future
+  * [[Things to Improve|Things-to-Improve]]
+  * [[Future Direction|Future-Direction]]
+    * [[Liblouis translation tables|Liblouis-translation-tables]]
