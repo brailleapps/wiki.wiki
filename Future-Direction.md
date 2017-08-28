@@ -1,36 +1,44 @@
 # Introduction #
 This document contains and overview of future plans and current progress. Strike through text is used to indicate recent changes, most often when something has been completed.
 
-# Table of Contents #
-- Support for a braille translation format
-- Support for additional languages
-- Non-standard hyphenation
-- Braille CSS
-- Editing
-- Java 9
-- CSS support
-- Mathematics
+# Support for additional languages #
+Supporting more languages would make it a better production tool. 
 
-# Support for a braille translation format #
+__This feature is critical for wide adoption.__
+
+## Support for a braille translation format ##
 Support for a braille translation format would make it easier to add new languages and is a missing piece in the suite of specifications, e.g. [Liblouis table format](https://github.com/snaekobbi/liblouis-table-spec).
 
-# Support for additional languages #
-Supporting more languages would make it a better production tool.
+# Support for non XML-compliant HTML #
+Most HTML-documents are not XML-compliant. This is to be expected, as most versions of HTML aren't based on XML. However, Dotify requires XML-compliant HTML (i.e. XHTML) which is most common in XML-based work flows.
 
-# Non-standard hyphenation #
-Support for non-standard hyphenation is already supported in some parts of the system, but it is not yet supported by the hyphenation library texhyphj nor by OBFL.
+__This feature is important for wide adoption.__
 
-# Braille CSS #
-The support for Braille CSS that was developed in the project should also be made available in standalone Dotify.
+# CSS support #
+A braille friendly interpretation of standard CSS instructions would enable users to easily convert any xml based 
+document.
+
+__This feature is useful for wide adoption.__
+
+## Braille CSS ##
+Support for Braille CSS that was developed in the [Braille in Daisy Pipeline 2 project](https://github.com/snaekobbi) should also be made available in standalone Dotify.
 
 # Editing #
-Adding support for an interactive braille editor is within reach, but requires a significant amount of work. [PLANNED]
+Adding support for an interactive braille editor is within reach, but requires a significant amount of work.
+
+__This feature is useful for braille producers.__
 
 # Java 9 #
 Java 9 will be highly relevant to the brailleapps projects, as Java 9 introduces a technology complementary to SPI and OSGi, possibly superseding one or both of the current technologies.
 
-# CSS support #
-A braille friendly interpretation of standard CSS instructions would enable users to easily convert any xml based document.
+__This feature is important for maintenance.__
 
 # Mathematics #
 Support for mathematics would complete the Dotify feature set.
+
+__This feature is useful for braille producers.__
+
+# Non-standard hyphenation #
+Support for non-standard hyphenation is already supported in some parts of the system, but it is not yet supported by the hyphenation library texhyphj nor by OBFL.
+
+__This feature is useful for braille producers.__
