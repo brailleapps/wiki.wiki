@@ -29,6 +29,7 @@ The goal of these projects is to provide braille translation and formatting as w
 - [dotify.text.impl](https://github.com/brailleapps/dotify.text.impl)
 - [dotify.translator.impl](https://github.com/brailleapps/dotify.translator.impl)
 - [dotify.formatter.impl](https://github.com/brailleapps/dotify.formatter.impl)
+- [docs-to-html](https://github.com/brailleapps/docs-to-html)
 
 ## Consumer bundles ##
 - [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
