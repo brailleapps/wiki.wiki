@@ -6,7 +6,7 @@ These requirements were met by an embedded mini server with the user's default w
 
 This application was called Easy Embossing Utility.
 
-Easy Embossing Utility soon evolved to contain a preview of the book and around that time the installation free requirement was abandoned, due to lack of interest in that mode of distribution.
+Easy Embossing Utility soon evolved to contain a preview of the book and around that time the installation free requirement was abandoned.
 
 Over time, additional features were added, including the possibility to switch the open book from within the application, as well as the possibility to search for books based on metadata.
 
