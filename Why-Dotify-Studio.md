@@ -9,7 +9,6 @@ and braille-utils APIs. No other application does this.
  - Can find features dynamically at runtime without the need for compile time configuration
  - Reduces the use of obscure technology
  - supports localization
- - is extensible (specialized features can be added dynamically through a commonly useful interface)
 
 ## What about Pipeline? ##
 
