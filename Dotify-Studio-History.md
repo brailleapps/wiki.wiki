@@ -4,7 +4,7 @@ Development of a GUI for embossing PEF-files begun in 2007, simultaneously with 
 
 These requirements were met by an embedded mini server with the user's default web browser as UI (installing Java was admittedly still needed). The default browser could be expected to be supported by the user's screen readers as long as the HTML was reasonably well structured. Because the application needed to be very small, a custom web server was built to bridge the java application and the HTML-based user interface.
 
-The application was called Easy Embossing Utility.
+This application was called Easy Embossing Utility.
 
 Easy Embossing Utility soon evolved to contain a preview of the book and around that time the installation free requirement was abandoned, due to lack of interest in that mode of distribution.
 
