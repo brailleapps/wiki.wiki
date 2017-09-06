@@ -21,7 +21,9 @@
 __Dotify__
 
 
-* [[Why Dotify|Why-Dotify]]
+* Why
+  * [[Why Dotify|Why-Dotify]]
+  * [[Why Dotify Studio|Why-Dotify-Studio]]
 * History
   * [[Dotify|Dotify-History]]
   * [[Dotify Studio|Dotify-Studio-History]]
