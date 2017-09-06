@@ -22,8 +22,9 @@ __Dotify__
 
 
 * [[Why Dotify|Why-Dotify]]
-* [[Dotify History|Dotify-History]]
-* [[Dotify Studio History|Dotify-Studio-History]]
+* History
+  * [[Dotify|Dotify-History]]
+  * [[Dotify Studio|Dotify-Studio-History]]
 * [[Design|Dotify-Design]]
   * [[Inputs|Dotify-Inputs]]
   * [[Outputs|Dotify-Outputs]]
