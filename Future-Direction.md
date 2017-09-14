@@ -35,6 +35,8 @@ __This feature is useful for braille producers.__
 # Java 9 #
 Java 9 will be highly relevant to the brailleapps projects, as Java 9 introduces a technology complementary to SPI and OSGi, possibly superseding one or both of the current technologies. Also, Java 9 introduces the possibility of building runtimes with reduced footprint.
 
+See also [[Java 9 Migration Plan|Java-9-migration-plan]].
+
 __This feature is important for maintenance and for embedded systems.__
 
 # Mathematics #
