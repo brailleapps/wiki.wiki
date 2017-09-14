@@ -38,6 +38,7 @@ __Dotify__
   * [[Points of Interaction|Dotify-Points-of-Interaction]]
 * [[Offending Versions|Offending-versions]]
 * Future
+  * [[Java 9 Migration Plan|Java-9-migration-plan]
   * [[Things to Improve|Things-to-Improve]]
   * [[Future Direction|Future-Direction]]
     * [[Liblouis translation tables|Liblouis-translation-tables]]
