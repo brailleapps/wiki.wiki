@@ -6,7 +6,7 @@ The idea is to try to use super-package naming for the existing projects, see ht
 Artifact names remain the same, as long as the project names remain the same.
 
 ### dotify.api ###
-The super package `org.daisy.dotify.api` matches the project name and can be turned into a module name using the super package approach. Currently, the structure is this: 
+The super-package `org.daisy.dotify.api` matches the project name and can be the module name. Currently, the structure is this: 
 ```
 org.daisy.dotify.api.engine
 org.daisy.dotify.api.formatter
