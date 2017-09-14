@@ -1,0 +1,76 @@
+# Java 9 migration plan #
+This document describes the preliminary plan to migrate to Java 9.
+
+## Module naming ##
+The idea is to try to use super-package naming for the existing projects, see http://blog.joda.org/2017/04/java-se-9-jpms-module-naming.html. However, the current package structure of most projects doesn't map to a unique super package. In some cases, this might be solved by renaming packages. See below for some examples.
+
+### dotify.api ###
+The super package `org.daisy.dotify.api` matches the project name and can be turned into a module name using the super package approach. Currently, the structure is this: 
+```
+org.daisy.dotify.api.engine
+org.daisy.dotify.api.formatter
+org.daisy.dotify.api.hyphenator
+org.daisy.dotify.api.obfl
+org.daisy.dotify.api.text
+org.daisy.dotify.api.translator
+org.daisy.dotify.api.writer
+org.daisy.dotify.consumer.engine
+org.daisy.dotify.consumer.formatter
+org.daisy.dotify.consumer.hyphenator
+org.daisy.dotify.consumer.obfl
+org.daisy.dotify.consumer.text
+org.daisy.dotify.consumer.translator
+org.daisy.dotify.consumer.writer
+org.daisy.dotify.graphics
+```
+
+For the packages starting with `org.daisy.dotify.consumer`, the solution is to move these into the API. Either directly into the corresponding api package (which would make the classes in these packages visible to OSGi), or into sub packages:
+```
+...
+org.daisy.dotify.api.engine.spi
+org.daisy.dotify.api.formatter.spi
+org.daisy.dotify.api.hyphenator.spi
+org.daisy.dotify.api.obfl.spi
+org.daisy.dotify.api.text.spi
+org.daisy.dotify.api.translator.spi
+org.daisy.dotify.api.writer.spi
+...
+```
+The later approach will be able to keep the contents of these packages hidden from OSGi.
+
+The `org.daisy.dotify.graphics` package will simply be renamed to `org.daisy.dotify.api.graphics`.
+
+### dotify.task-api ###
+This project has multiple problems. For one, the name cannot be turned into a module name (from trial-and-error, dash appears to be illegal in module names). The other problem is that the super-package is `org.daisy.dotify.api`, the same as in the dotify.api project. This could be solved by renaming everything in this project from `org.daisy.dotify.api.*` to e.g. `org.daisy.dotify.api.xyz.*`, but in this case renaming the project itself and create a package structure based on the new name is preferred as the task API is conceptually unrelated to the scope of Dotify. The proposed new name is __streamline__.
+
+Current structure:
+```
+org.daisy.dotify.api.config
+org.daisy.dotify.api.identity
+org.daisy.dotify.api.tasks
+org.daisy.dotify.api.validity
+org.daisy.dotify.consumer.config
+org.daisy.dotify.consumer.identity
+org.daisy.dotify.consumer.tasks
+org.daisy.dotify.consumer.validity
+```
+
+New structure:
+```
+org.daisy.streamline.api.config
+org.daisy.streamline.api.config.spi
+org.daisy.streamline.api.identity
+org.daisy.streamline.api.identity.spi
+org.daisy.streamline.api.tasks
+org.daisy.streamline.api.tasks.spi
+org.daisy.streamline.api.validity
+org.daisy.streamline.api.validity.spi
+```
+
+## Bundle/module versions ##
+When migrating to Java 8, a single release was made with all changes in it. Migration to Java 9 is going to be more complex. It will involve access restrictions which may or may not be compatible with OSGi. As described above, it may introduce some changes in package names. In addition to this, the usual major version tasks remain, such as changing the compile target and removing deprecated methods.
+
+Because of this, the migration will use intermediary releases on the form: x.0.0-ayz (where x, y and z are variables). For example 4.0.0-a01 would be the first release of a particular component. This release will not be more unstable than regular releases, aside from the fact that it doesn't guarantee any backwards compatibility with any previous versions. It will therefore be especially important to read and understand the consequences of upgrading to any particular version. For example, the dotify.api version 4.0.0-a01 will be compiled for Java 8, but using a different package structure. This makes it possible to ease into the upgrade without imposing compatibility restrictions which would otherwise trigger new major versions.
+
+### Why not use major versions for these changes? ###
+The reason is that it is difficult to manage 20 components with different Java requirements for the same major versions. It is therefore desirable that all components in the same project have the same major version for Java 9 (4 for dotify and 4 or 5 for braille-utils). If major versions were used, some packages with less complex migration might have to skip major versions to achieve this, which would be confusing. Components that are already behind, might stay behind. In practice, the api projects might be the ones most affected by this.
