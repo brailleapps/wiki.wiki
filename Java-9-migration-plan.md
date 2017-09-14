@@ -1,4 +1,3 @@
-# Java 9 migration plan #
 This document describes the preliminary plan to migrate to Java 9.
 
 ## Module naming ##
