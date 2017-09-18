@@ -3,7 +3,7 @@ This document describes the preliminary plan to migrate to Java 9.
 ## Module naming ##
 The idea is to try to use super-package naming for the existing projects, see http://blog.joda.org/2017/04/java-se-9-jpms-module-naming.html. However, the current package structure of most projects doesn't map to a unique super-package. In some cases, this might be solved by renaming packages. See below for some examples.
 
-Artifact names remain the same, as long as the project names remain the same.
+Artifact names remain the same, as long as the project names remain the same. This means that _there could be a discrepancy between the naming of the artifact and the module_.
 
 ### dotify.api ###
 The super-package `org.daisy.dotify.api` matches the project name and can be the module name. Currently, the structure is this: 
