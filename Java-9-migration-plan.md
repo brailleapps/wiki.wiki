@@ -71,10 +71,16 @@ org.daisy.streamline.api.validity.spi
 ## Bundle/module versions ##
 When migrating to Java 8, a single release was made with all changes in it. Migration to Java 9 is going to be more complex. It will involve access restrictions which may or may not be compatible with OSGi. As described above, it may introduce some changes in package names. In addition to this, the usual major version tasks remain, such as changing the compile target and removing deprecated methods.
 
-Because of this, the migration will use intermediary releases on the form: x.0.0-ayz (where x, y and z are variables). For example 4.0.0-a01 would be the first release of a particular component. These releases will not be more unstable than regular releases in terms of stability of algorithms (i.e. bugs). However, they will not guarantee any backwards compatibility with any previous versions. It will therefore be especially important to read and understand the consequences of upgrading to any particular version. For example, the dotify.api version 4.0.0-a01 will be compiled for Java 8, but using a different package structure. This makes it possible to ease into the upgrade without imposing compatibility restrictions which would otherwise require new major versions.
+### 4.0.0 versions - package restructuring ###
+The next major version will focus on a module compatible package structure. That is all that will happen for the dotify components in version 4.0.0 (besides the usual major version tasks). For the braille utils components, version 4.0.0 will also involve a move from Java 7 to Java 8.
+ 
+### 5.0.0 versions ##
+If additional versions are needed, the migration will use intermediary releases on the form: x.0.0-ayz (where x, y and z are variables). For example 5.0.0-a01 would be the first release of a particular component. These releases will not be more unstable than regular releases in terms of stability of algorithms (i.e. bugs). However, they will not guarantee any backwards compatibility with any previous versions. It will therefore be especially important to read and understand the consequences of upgrading to any particular version. This makes it possible to ease into the upgrade without imposing compatibility restrictions which would otherwise require new major versions.
 
-### Why not use major versions for these changes? ###
-The reason is that it is difficult to manage 20 components with different Java requirements for the same major versions. It is therefore desirable that all components in the same group have the same major version for Java 9 (4 for dotify and 4 or 5 for braille-utils). If major versions were used, some packages with less complex migration might have to skip major versions to achieve this, which would be confusing. Components that are already behind, might stay behind. In practice, the api projects might be the ones most affected by this.
+#### Why not use major versions for these changes? ####
+It is difficult to manage 20 components with different Java requirements for the same major versions. It is therefore desirable that all components in the same group have the same major version for Java 9. If major versions were freely used in the transition process, some packages with less complex migration might have to skip major versions to achieve this, which would be confusing.
+
+Components that are already behind, might stay behind.
 
 ## Modules vs. OSGi ##
 The need for OSGi in these projects can be questioned because:
