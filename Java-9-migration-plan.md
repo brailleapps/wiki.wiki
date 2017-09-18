@@ -75,3 +75,12 @@ Because of this, the migration will use intermediary releases on the form: x.0.0
 
 ### Why not use major versions for these changes? ###
 The reason is that it is difficult to manage 20 components with different Java requirements for the same major versions. It is therefore desirable that all components in the same group have the same major version for Java 9 (4 for dotify and 4 or 5 for braille-utils). If major versions were used, some packages with less complex migration might have to skip major versions to achieve this, which would be confusing. Components that are already behind, might stay behind. In practice, the api projects might be the ones most affected by this.
+
+## Modules vs. OSGi ##
+The need for OSGi in these projects can be questioned because:
+- The SPI discovery mechanism is strengthened in Java 9
+- Modules in Java 9 ensures encapsulation of module internal packages
+
+In the Java 9 compatible versions, modules will be the primary model for encapsulation. Therefore, it makes sense that SPI is the primary model for service discovery. This means that OSGi incompatible classes that are currently in separate packages (hidden from the OSGi framework) will move into the fully public API. For SPI contexts, this means that the SPIHelper classes scattered throughout the projects can be removed. For OSGi contexts, it means that extra care must be taken not to use these classes.
+
+The support for OSGi remains, but with the above changes.
