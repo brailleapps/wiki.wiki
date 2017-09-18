@@ -8,6 +8,8 @@ The SPI is part of the Java API and it is easy to use. It does however have some
 
 Implementations that are to be provided as Java services must be registered in the `META-INF/services` folder. That folder should contain one file for each SPI interface. The file name must be equal to the interface's canonical name. The contents of each file should be a list of canonical names of implementing classes.
 
+Note that Java 9 uses the module-info file to describe services.
+
 ### OSGi ###
 To use OSGi services, the application must run in an OSGi container.
 
@@ -29,3 +31,5 @@ If the object is created in an OSGi context, its references (or dependencies) ar
 In an SPI context it's a bit more complicated however (if the goal is to also support OSGi, that is). These methods are not, and cannot be, in the API and cannot be used in an SPI context since instances created with SPI are only aware of methods provided by the interface. The caller cannot be expected to know what references every possible implementation needs anyway. Fortunately, the caller can know that it is in SPI context however (typically by the use of `ServiceLoader.load(class)`). Therefore, when creating objects using for example `ServiceLoader.load(class)`, the method `setCreatedWithSPI()` can be called on the created instance to inform it that it itself can use calls to `ServiceLoader.load(class)` to set up its references (or dependencies) and so on. Note that the instance typically calls `newInstance()` on concrete classes rather than calling `ServiceLoader` directly.
 
 This solves the main problem, but there is one issue remaining. Some implementations are factories that should be used in SPI context (typically via `newInstance()`) but these should not be used directly in OSGi context. They should therefore be in private packages and thus inaccessible in OSGi context. The problem is, that compile time dependencies on these classes are forbidden, even if not used in the OSGi context at runtime. To get around this problem, reflexion must be used to call these classes within the SPI context.
+
+Note that the above will change somewhat in Java 9, see the [[Java 9 migration plan|Java-9-migration-plan]].
