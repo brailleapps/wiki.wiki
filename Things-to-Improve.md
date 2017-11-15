@@ -29,10 +29,10 @@ There are some restrictions in the handling of XML data that, while not urgent, 
 ## Volume breaking ##
 The volume breaking improvements planned within the project are not finished. Moving of block content off a sheet and onto the next one if a break occurs has not been implemented. See
 [#6](https://github.com/brailleapps/dotify/issues/6),
-[#61](https://github.com/brailleapps/dotify/issues/61),
-[#93](https://github.com/brailleapps/dotify/issues/93),
+<del>[#61](https://github.com/brailleapps/dotify/issues/61)</del>,
+<del>[#93](https://github.com/brailleapps/dotify/issues/93)</del>,
 [#104](https://github.com/brailleapps/dotify/issues/104),
-[#180](https://github.com/brailleapps/dotify/issues/180).
+<del>[#180](https://github.com/brailleapps/dotify/issues/180)</del>.
 
 ## Contracted braille ##
 Support for Swedish contracted braille was part of the original plan, but is still not started.
