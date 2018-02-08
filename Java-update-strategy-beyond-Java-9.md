@@ -1,4 +1,4 @@
-Over the years the Java community has been spoiled with backwards compatibility, especially when comparing to other platforms. For example, pretty much every major iOS release has broken both existing builds and already compiled code.
+Over the years the Java community has been spoiled with excellent backwards compatibility. I can run my 2005 project on Java 8 without recompiling. Now compare this with other platforms. For example, pretty much every major iOS release has introduced compiler errors and broken already compiled and deployed code.
 
 Starting with Java 9, the release schedule for Java has changed from a fixed feature frame to a fixed time frame. This inevitably changes how we plan our own releases.
 
