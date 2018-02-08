@@ -39,7 +39,7 @@ __Dotify__
 * [[Offending Versions|Offending-versions]]
 * Future
   * [[Java 9 Migration Plan|Java-9-migration-plan]]
-  * [[Java Update Strategy Beyond Java 9|Java-update-strategy-beyond-Java-9]]
+  * [[Beyond Java 9|Java-update-strategy-beyond-Java-9]]
   * [[Things to Improve|Things-to-Improve]]
   * [[Future Direction|Future-Direction]]
     * [[Liblouis translation tables|Liblouis-translation-tables]]
