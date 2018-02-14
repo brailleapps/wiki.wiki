@@ -10,7 +10,7 @@ A more reasonable approach would be to always support the _current version_ of t
 
 **What about IDE and build tools?** Java 9 has been especially problematic to add support for. Neither Eclipse nor Gradle are fully there yet.* Going forward, these problems are likely going to be smaller. One reason is the already mentioned smaller steps between major versions, another is that disruptive changes in Java are extremely rare. Java 9 is an exception, not the norm.
 
-* Update 180214: Eclipse Oxygen.2 with Buildship 2.2.1 is able to compile and run on Java 9 (without module support).
+&#42; Update 180214: Eclipse Oxygen.2 with Buildship 2.2.1 is able to compile and run on Java 9 (without module support).
 
 **What about the module system?** Moving to the module system introduced in Java 9 is imperative in the long run, but the migration path and timing is less clear, especially given the current state of IDEs and build tools. Unfortunately, it may very well be the case that making releases for Java 10, 11 or even 12 comes before modularization, depending on when/if Oracle will remove support for the classpath system.
 
