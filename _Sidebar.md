@@ -1,9 +1,24 @@
 * [[Welcome|Home]]
+* Why
+  * [[Why Dotify|Why-Dotify]]
+  * [[Why Dotify Studio|Why-Dotify-Studio]]
+* History
+  * [[Dotify|Dotify-History]]
+  * [[Dotify Studio|Dotify-Studio-History]]
 * [[Core Objectives|Core-Objectives]]
 * [[Design|Design]]
   * [[Service Discovery|Service-discovery]]
   * [[About PEF|About-PEF]]
   * [[About OBFL|About-OBFL]]
+  * [[Dotify|Dotify-Design]]
+    * [[Inputs|Dotify-Inputs]]
+    * [[Outputs|Dotify-Outputs]]
+    * [[Components|Dotify-Components]]
+       * [[Source Format Interpreter|Source-format-interpreter]]
+       * [[Formatter|Formatter]]
+       * [[Translator|Translator]]
+       * [[Hyphenator|Hyphenator]]
+    * [[Points of Interaction|Dotify-Points-of-Interaction]]
 * [[Coding|Coding]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
   * [[IDE support|IDE-support]]
@@ -14,28 +29,6 @@
   * [[Documentation|Documentation]]
     * [[Badges|Badges]]
   * [[Versioning|Versioning]]
-
-<hr>
-
-
-__Dotify__
-
-
-* Why
-  * [[Why Dotify|Why-Dotify]]
-  * [[Why Dotify Studio|Why-Dotify-Studio]]
-* History
-  * [[Dotify|Dotify-History]]
-  * [[Dotify Studio|Dotify-Studio-History]]
-* [[Design|Dotify-Design]]
-  * [[Inputs|Dotify-Inputs]]
-  * [[Outputs|Dotify-Outputs]]
-  * [[Components|Dotify-Components]]
-     * [[Source Format Interpreter|Source-format-interpreter]]
-     * [[Formatter|Formatter]]
-     * [[Translator|Translator]]
-     * [[Hyphenator|Hyphenator]]
-  * [[Points of Interaction|Dotify-Points-of-Interaction]]
 * [[Offending Versions|Offending-versions]]
 * Future
   * [[Java 9 Migration Plan|Java-9-migration-plan]]
