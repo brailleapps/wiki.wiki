@@ -21,7 +21,6 @@
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
 * [[Coding|Coding]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
-  * [[IDE support|IDE-support]]
   * [[Building and Testing|Building-and-Testing]]
   * [[Issue tracking|Issues]]
   * [[Committing Code|Committing-Code]]
