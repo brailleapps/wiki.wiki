@@ -29,6 +29,7 @@
   * [[Documentation|Documentation]]
     * [[Badges|Badges]]
   * [[Versioning|Versioning]]
+* [[Localization|Localization]]
 * [[Offending Versions|Offending-versions]]
 * Future
   * [[Java 9 Migration Plan|Java-9-migration-plan]]
