@@ -8,8 +8,6 @@
 * [[Core Objectives|Core-Objectives]]
 * [[Design|Design]]
   * [[Service Discovery|Service-discovery]]
-  * [[About PEF|About-PEF]]
-  * [[About OBFL|About-OBFL]]
   * [[Dotify|Dotify-Design]]
     * [[Inputs|Dotify-Inputs]]
     * [[Outputs|Dotify-Outputs]]
