@@ -1,4 +1,6 @@
 # Coding
+If you're having trouble with the guidelines, please contact us so that we can improve them.
+
 ## General guidelines
 
 * Keep the master branch even to or ahead of the latest release
