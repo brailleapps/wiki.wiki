@@ -21,7 +21,7 @@
   * [[Publishing Artifacts|Publishing-Artifacts]]
   * [[Contribution Guidelines|Contribution-guidelines]]
   * [[Documentation|Documentation]]
-    * [[Badges|Badges]]
+    * [[Project Types|Project-Types]]
   * [[Versioning|Versioning]]
 * [[Localization|Localization]]
 * [[Offending Versions|Offending-versions]]
