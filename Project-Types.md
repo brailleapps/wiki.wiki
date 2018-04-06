@@ -1,5 +1,5 @@
 # Project types
-The type badge indicate the type of artifact produced by the project.
+The project type badges can be used to indicate the type of artifact produced by the project.
 
 Note that some type blending may occur. For example, an API that provides some essential default implementations can still be classified as an API.
 
