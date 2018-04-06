@@ -36,3 +36,7 @@ Areas that lack support for localization, but could possibly benefit from it inc
 * The Dotify CLI user interface (see https://github.com/brailleapps/dotify-cli/issues/15)
 * Task parameters and descriptions (see https://github.com/brailleapps/streamline-api/issues/13)
 * Error messages (see https://github.com/brailleapps/issues/issues/25)
+
+## Monitor changes
+If you want to be notified when localization updates are needed, you can monitor specific files using this tool (not tested):
+https://app.github-file-watcher.com/
