@@ -2,9 +2,6 @@
 ## Description ##
 As the name suggests, the source format interpreter acts as an interpreter between the source format and the formatter, so that the formatter can understand how to perform the layout.
 
-## Techniques ##
-Java, StAX, XSLT, OBFL, Schematron, RelaxNG
-
 ## Functionality and features ##
   * Configurable parameters
     * page dimensions
