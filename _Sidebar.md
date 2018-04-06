@@ -13,7 +13,6 @@
     * [[Outputs|Dotify-Outputs]]
     * [[Components|Dotify-Components]]
        * [[Source Format Interpreter|Source-format-interpreter]]
-       * [[Formatter|Formatter]]
     * [[Points of Interaction|Dotify-Points-of-Interaction]]
 * [[Coding|Coding]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
