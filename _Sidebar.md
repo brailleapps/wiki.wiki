@@ -10,7 +10,7 @@
     * [[Inputs|Dotify-Inputs]]
     * [[Outputs|Dotify-Outputs]]
     * [[Components|Dotify-Components]]
-    * [[Points of Interaction|Dotify-Points-of-Interaction]]
+    * [[Shareable Items|Dotify-Shareable-Items]]
 * [[Coding|Coding]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
   * [[Building and Testing|Building-and-Testing]]
