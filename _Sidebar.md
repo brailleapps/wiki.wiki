@@ -1,11 +1,11 @@
 * [[Welcome|Home]]
+* [[Core Objectives|Core-Objectives]]
 * Why
   * [[Why Dotify|Why-Dotify]]
   * [[Why Dotify Studio|Why-Dotify-Studio]]
 * History
   * [[Dotify|Dotify-History]]
   * [[Dotify Studio|Dotify-Studio-History]]
-* [[Core Objectives|Core-Objectives]]
 * [[Design|Design]]
   * [[Service Discovery|Service-discovery]]
   * [[Dotify|Dotify-Design]]
