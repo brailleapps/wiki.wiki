@@ -3,7 +3,7 @@
 Java 8 or later
 
 ## Additional technologies ##
-Java SPI, StAX, OSGi, XSLT, Schematron, Relax NG
+Java SPI, StAX, OSGi, XSLT, Schematron, Relax NG, [Streamline Engine](https://github.com/brailleapps/streamline-engine)
 
 Building and testing: JUnit, Gradle, Git
 
