@@ -1,6 +1,6 @@
 # Project description #
 The following information about each project should be easy to obtain:
-* The type of project (see [[Project Types|Project-Types]])
+* The type of project (see [[Project Types|Types]])
 * The health of the project (e.g. badge from the latest build)
 * What the project does
 * How to use it
