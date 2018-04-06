@@ -1,6 +1,12 @@
 # Components
 All components listed below are Java API's with factories where implementations can be discovered using SPI and/or OSGi.
 
+## Source format interpreter
+Source format interpreters acts as interpreter between a source format and OBFL, so that the formatter can understand how to perform the layout.
+
+### Limitations
+A single file is required as input and as output.
+
 ## Formatter
 The formatting component aims to produce formatted braille using the OBFL-file as its input.
 
