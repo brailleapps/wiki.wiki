@@ -1,9 +1,6 @@
 # Translator #
 ## Description ##
-The translator component includes both translation and line breaking.
-
-## Techniques ##
-Java, Java SPI, OSGi
+The translator is responsible for both translation and line breaking.
 
 ## Functionality and features ##
   * Design allows support for a variety of co-existing implementations besides Java, e.g. based on
@@ -11,7 +8,7 @@ Java, Java SPI, OSGi
     * Liblouis tables
   * Hyphenation component design allows support for non-standard hyphenation
   * Translation component design allows support for complex/specialized translation rules, e.g.
-    * Swedish capitalization rules
+    * Complex capitalization rules
     * use cases that are dependent on hyphenation/line breaking, such as number continuation sign and hyphenation point dependent translation
   * Marker processing component design allows support for:
     * complex contents and structure dependent braille markers
@@ -26,5 +23,3 @@ Java API with factory. Implementations can register using SPI and/or OSGi. The c
 
 The component is responsible for hyphenating and line breaking because doing so allows for special translation use cases that require knowledge about line breaking and hyphenation.
 
-## Limitations ##
-Currently, braille translation is implemented for Swedish only.
