@@ -3,7 +3,7 @@
 * Why
   * [[Why Dotify|Why-Dotify]]
   * [[Why Dotify Studio|Why-Dotify-Studio]]
-* History
+* [[History|History]]
   * [[Dotify|Dotify-History]]
   * [[Dotify Studio|Dotify-Studio-History]]
 * [[Design|Design]]
