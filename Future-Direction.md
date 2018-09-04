@@ -28,7 +28,7 @@ Support for Braille CSS that was developed in the [Braille in Daisy Pipeline 2 p
 __This feature is important for braille producers.__
 
 # Editing #
-Adding support for an interactive braille editor is within reach, but requires a significant amount of work.
+Adding support for a fully interactive braille editor is within reach, but requires a significant amount of work. Meanwhile, Dotify Studio offers interactivity in some aspects.
 
 __This feature is useful for braille producers.__
 
