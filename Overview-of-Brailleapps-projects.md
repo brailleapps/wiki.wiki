@@ -19,7 +19,6 @@ The goal of these projects is to provide braille translation and formatting as w
 
 ## Library bundles ##
 - [dotify.common](https://github.com/brailleapps/dotify.common)
-- [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
 - [streamline-engine](https://github.com/brailleapps/streamline-engine)
 - [streamline-cli](https://github.com/brailleapps/streamline-cli)
 
@@ -31,6 +30,9 @@ The goal of these projects is to provide braille translation and formatting as w
 - [dotify.translator.impl](https://github.com/brailleapps/dotify.translator.impl)
 - [dotify.formatter.impl](https://github.com/brailleapps/dotify.formatter.impl)
 - [docs-to-html](https://github.com/brailleapps/docs-to-html)
+
+## Consumer bundles ##
+- [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
 
 # Developer Tools #
 
