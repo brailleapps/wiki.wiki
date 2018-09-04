@@ -15,12 +15,13 @@ The goal of these projects is to provide braille translation and formatting as w
 ## APIs ##
 - [braille-utils.api](https://github.com/brailleapps/braille-utils.api)
 - [dotify.api](https://github.com/brailleapps/dotify.api)
-- [dotify.task-api](https://github.com/brailleapps/dotify.task-api)
+- [dotify.streamline-api](https://github.com/brailleapps/streamline-api)
 
 ## Library bundles ##
-- [braille-utils.basic-cli](https://github.com/brailleapps/braille-utils.basic-cli)
 - [dotify.common](https://github.com/brailleapps/dotify.common)
-- [dotify.task-runner](https://github.com/brailleapps/dotify.task-runner)
+- [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
+- [streamline-engine](https://github.com/brailleapps/streamline-engine)
+- [streamline-cli](https://github.com/brailleapps/streamline-cli)
 
 ## Provider bundles ##
 - [braille-utils.impl](https://github.com/brailleapps/braille-utils.impl)
@@ -30,9 +31,6 @@ The goal of these projects is to provide braille translation and formatting as w
 - [dotify.translator.impl](https://github.com/brailleapps/dotify.translator.impl)
 - [dotify.formatter.impl](https://github.com/brailleapps/dotify.formatter.impl)
 - [docs-to-html](https://github.com/brailleapps/docs-to-html)
-
-## Consumer bundles ##
-- [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
 
 # Developer Tools #
 
