@@ -43,6 +43,7 @@ The goal of these projects is to provide braille translation and formatting as w
 
 # Archived projects #
 Most of the projects above originated in the following archived projects.
+- [braille-utils.api](https://github.com/brailleapps/braille-utils.api)
 - [braille-utils-cli](https://github.com/brailleapps/braille-utils-cli)
 - [brailleutils](https://github.com/brailleapps/brailleutils)
 - [dotify](https://github.com/brailleapps/dotify)
