@@ -24,7 +24,7 @@
 * [[Localization|Localization]]
 * [[Offending Versions|Offending-versions]]
 * Future
-  * [[Java 9 Migration Plan|Java-9-migration-plan]]
+  * [[Java 9 Modules Plan|Java-9-modules-plan]]
   * [[Beyond Java 9|Java-update-strategy-beyond-Java-9]]
   * [[Things to Improve|Things-to-Improve]]
   * [[Future Direction|Future-Direction]]
