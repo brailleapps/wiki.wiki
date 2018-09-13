@@ -13,7 +13,6 @@ The goal of these projects is to provide braille translation and formatting as w
 - [dotify-studio-installer](https://github.com/brailleapps/dotify-studio-installer)
 
 ## APIs ##
-- [braille-utils.api](https://github.com/brailleapps/braille-utils.api)
 - [dotify.api](https://github.com/brailleapps/dotify.api)
 - [dotify.streamline-api](https://github.com/brailleapps/streamline-api)
 
