@@ -22,7 +22,7 @@
     * [[Project Types|Types]]
   * [[Versioning|Versioning]]
 * [[Localization|Localization]]
-* [[Offending Versions|Offending-versions]]
+* [[Offending Versions|Offending-Versions]]
 * Future
   * [[Java 9 Modules Plan|Java-9-modules-plan]]
   * [[Beyond Java 9|Java-update-strategy-beyond-Java-9]]
