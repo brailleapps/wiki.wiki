@@ -1,14 +1,42 @@
 If you're having trouble with the guidelines, please contact us so that we can improve them.
 
 ## General
-* Keep the master branch even to or ahead of the latest release
-* Prefer working on the master branch whenever possible (disruptive changes or experiments should of course have their own branches)
-* Keep dependencies to a minimum (including transitive dependencies)
-* Use the primary technology whenever possible
-* Introduce new technologies in an orderly fashion
-* Remove deprecated technologies promptly
-* Update version numbers as detailed in [[versioning|Versioning]]
+* Update version numbers as detailed [below](#versioning)
 * Keep mandatory configuration to a minimum
-* Use Travis
 * Encode all source code with UTF-8
 * Prefer copy constructors and copy methods over `Object.clone()`
+* Use Travis
+
+## Branches
+* Keep the master branch even to or ahead of the latest release
+* Prefer working on the master branch whenever possible
+* Disruptive changes or experiments should have their own branches
+
+## Dependencies
+* Keep dependencies to a minimum (including transitive dependencies)
+* Use the primary technologies whenever possible
+* Introduce new technologies in an orderly fashion
+* Remove deprecated technologies promptly
+
+## Versioning
+Versions should be compatible with OSGi versioning guidelines, a.k.a. [Semantic Versioning](http://www.osgi.org/wiki/uploads/Links/SemanticVersioning.pdf) or http://semver.org/. In summary:
+
+### When to change the major segment
+The major segment should change when the API changes such that consumers of the API must update their code.
+
+### When to change the minor segment
+The minor segment should change when the API changes such that only implementers of the API must update their code. E.g. when additional features have been added.
+
+### When to change the service segment
+The service segment should change when no changes to the API have taken place. E.g. when bugs are fixed (that do not change the API).
+
+### Updating the version number
+For each new commit, review your changes and determine if the commit contains changes that would require a change in major or minor version. If it does, compare the current snapshot version with the version number of the latest release (there should be a tag). If the latest release already has a lower major (in case of a major change) or lower minor version (in case of a minor change), you don't have to do anything. If it conflicts with the latest release, update the snapshot version so that it is possible to simply remove the snapshot suffix when the next release is prepared.
+
+When in doubt, increment the segment to the left of the segment in question.
+
+### Snapshot strategy
+Components should never have committed dependencies to snapshot versions. Instead, release the dependency often and write tests to test it before using it elsewhere.
+
+### Offending versions
+Document offending versions [[here|Offending-versions]].
