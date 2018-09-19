@@ -17,7 +17,7 @@
   * [[Development Environment|Development-Environment]]
   * [[Issue tracking|Issues]]
   * [[Committing Code|Committing-Code]]
-  * [[Publishing Artifacts|Publishing-Artifacts]]
+  * [[Deployment|Deployment]]
   * [[Contribution Guidelines|Contribution-guidelines]]
   * [[Documentation|Documentation]]
     * [[Project Types|Types]]
