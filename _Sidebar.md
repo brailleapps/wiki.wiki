@@ -13,14 +13,14 @@
     * [[Shareable Items|Dotify-Shareable-Items]]
 * Coding
   * [[Principles|Principles]]
+    * [[Documentation|Documentation]]
+      * [[Project Types|Types]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
   * [[Development Environment|Development-Environment]]
     * [[Issue tracking|Issues]]
     * [[Committing Code|Committing-Code]]
     * [[Contribution Guidelines|Contribution-guidelines]]
   * [[Deployment|Deployment]]
-  * [[Documentation|Documentation]]
-    * [[Project Types|Types]]
 * [[Localization|Localization]]
 * [[Offending Versions|Offending-Versions]]
 * Future
