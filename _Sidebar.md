@@ -18,7 +18,6 @@
       * [[Project Types|Types]]
   * [[Development Environment|Development-Environment]]
     * [[Issue tracking|Issues]]
-    * [[Committing Code|Committing-Code]]
     * [[Contribution Guidelines|Contribution-guidelines]]
   * [[Deployment|Deployment]]
 * [[Localization|Localization]]
