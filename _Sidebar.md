@@ -21,7 +21,6 @@
   * [[Contribution Guidelines|Contribution-guidelines]]
   * [[Documentation|Documentation]]
     * [[Project Types|Types]]
-  * [[Versioning|Versioning]]
 * [[Localization|Localization]]
 * [[Offending Versions|Offending-Versions]]
 * Future
