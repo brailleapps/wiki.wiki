@@ -12,6 +12,8 @@ If you're having trouble with an item, please contact us so that we can improve 
 * Encode all source code with UTF-8
 * Prefer copy constructors and copy methods over `Object.clone()`
 * Use Travis
+* Keep Gradle build files IDE agnostic
+* Never commit IDE specific files to the repository
 
 ## Branches
 * Keep the master branch even to or ahead of the latest release
