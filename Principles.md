@@ -12,8 +12,8 @@ If you're having trouble with an item, please contact us so that we can improve 
 * Encode all source code with UTF-8
 * Prefer copy constructors and copy methods over `Object.clone()`
 * Use Travis
-* Keep Gradle build files IDE agnostic
-* Never commit IDE specific files to the repository
+* Keep Gradle build files IDE agnostic (don't add IDE specific code to the Gradle builds)
+* Never commit IDE specific files to the repository. File patterns specific to a particular IDE can be added to .gitignore as needed, but don't commit the IDE specific files themselves to the repository. 
 
 ## Branches
 * Keep the master branch even to or ahead of the latest release
