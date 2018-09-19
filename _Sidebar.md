@@ -12,10 +12,10 @@
     * [[Components|Dotify-Components]]
     * [[Shareable Items|Dotify-Shareable-Items]]
 * Coding
+  * [[Project Overview|Overview-of-Brailleapps-projects]]
   * [[Principles|Principles]]
     * [[Documentation|Documentation]]
       * [[Project Types|Types]]
-  * [[Project Overview|Overview-of-Brailleapps-projects]]
   * [[Development Environment|Development-Environment]]
     * [[Issue tracking|Issues]]
     * [[Committing Code|Committing-Code]]
