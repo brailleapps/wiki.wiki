@@ -1,4 +1,6 @@
-If you're having trouble with the guidelines, please contact us so that we can improve them.
+The following principles apply to all the projects in the organization. Principles help to maintain consistency in the code base by ensuring that common problems are approached in the same way.
+
+If you're having trouble with an item, please contact us so that we can improve them.
 
 ## General
 * Update version numbers as detailed [below](#versioning)
