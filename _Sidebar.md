@@ -11,7 +11,8 @@
     * [[Outputs|Dotify-Outputs]]
     * [[Components|Dotify-Components]]
     * [[Shareable Items|Dotify-Shareable-Items]]
-* [[Coding|Coding]]
+* Coding
+  * [[Principles|Principles]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
   * [[Development Environment|Development-Environment]]
   * [[Issue tracking|Issues]]
