@@ -13,7 +13,7 @@
     * [[Shareable Items|Dotify-Shareable-Items]]
 * [[Coding|Coding]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
-  * [[Building and Testing|Building-and-Testing]]
+  * [[Development Environment|Development-Environment]]
   * [[Issue tracking|Issues]]
   * [[Committing Code|Committing-Code]]
   * [[Publishing Artifacts|Publishing-Artifacts]]
