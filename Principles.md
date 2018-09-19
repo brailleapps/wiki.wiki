@@ -1,10 +1,14 @@
-The following principles apply to all the projects in the organization. Principles help to maintain consistency in the code base by ensuring that common problems are approached in the same way.
+The following principles apply to all the projects in the brailleapps organization. Principles help to maintain consistency in the code base by ensuring that common problems are approached in the same way.
 
 If you're having trouble with an item, please contact us so that we can improve them.
 
-## General
+## Misc
 * Update version numbers as detailed [below](#versioning)
-* Keep mandatory configuration to a minimum
+* Document offending versions [[here|Offending-versions]]
+* Never commit snapshot dependencies
+* Always use tests to verify your changes
+* Release as often as needed, but make sure that you have a plan with each major and minor release
+* Avoid mandatory configuration
 * Encode all source code with UTF-8
 * Prefer copy constructors and copy methods over `Object.clone()`
 * Use Travis
@@ -13,6 +17,8 @@ If you're having trouble with an item, please contact us so that we can improve 
 * Keep the master branch even to or ahead of the latest release
 * Prefer working on the master branch whenever possible
 * Disruptive changes or experiments should have their own branches
+* Prefer rebasing over merging
+* Create a merge commit (instead of a fast forward merge) when adding a bulk of commits whose purpose is to illustrate how a change took place
 
 ## Dependencies
 * Keep dependencies to a minimum (including transitive dependencies)
@@ -36,9 +42,3 @@ The service segment should change when no changes to the API have taken place. E
 For each new commit, review your changes and determine if the commit contains changes that would require a change in major or minor version. If it does, compare the current snapshot version with the version number of the latest release (there should be a tag). If the latest release already has a lower major (in case of a major change) or lower minor version (in case of a minor change), you don't have to do anything. If it conflicts with the latest release, update the snapshot version so that it is possible to simply remove the snapshot suffix when the next release is prepared.
 
 When in doubt, increment the segment to the left of the segment in question.
-
-### Snapshot strategy
-Components should never have committed dependencies to snapshot versions. Instead, release the dependency often and write tests to test it before using it elsewhere.
-
-### Offending versions
-Document offending versions [[here|Offending-versions]].
