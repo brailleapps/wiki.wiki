@@ -14,7 +14,7 @@ The goal of these projects is to provide braille translation and formatting as w
 
 ## APIs ##
 - [dotify.api](https://github.com/brailleapps/dotify.api)
-- [dotify.streamline-api](https://github.com/brailleapps/streamline-api)
+- [streamline-api](https://github.com/brailleapps/streamline-api)
 
 ## Library bundles ##
 - [dotify.common](https://github.com/brailleapps/dotify.common)
