@@ -1,4 +1,4 @@
-Welcome to the Brailleapps common wiki!
+Welcome to the Brailleapps wiki!
 
 Our objectives are:
   1. to provide open-source braille solutions written in Java
