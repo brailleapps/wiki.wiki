@@ -1,5 +1,4 @@
 * [[Welcome|Home]]
-* [[Core Objectives|Core-Objectives]]
 * [[History|History]]
 * [[Dotify Studio Context|Dotify-Studio-Context]]
   * [[Functional Overview|Functional-Overview]]
