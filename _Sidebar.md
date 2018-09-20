@@ -4,6 +4,7 @@
   * [[Why Dotify|Why-Dotify]]
   * [[Why Dotify Studio|Why-Dotify-Studio]]
 * [[History|History]]
+* [[Quality Attributes|Quality-Attributes]]
 * [[Design|Design]]
   * [[Service Discovery|Service-discovery]]
   * [[Dotify|Dotify-Design]]
