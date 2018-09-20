@@ -1,12 +1,14 @@
 * [[Welcome|Home]]
 * [[Core Objectives|Core-Objectives]]
-* Why
-  * [[Why Dotify|Why-Dotify]]
-  * [[Why Dotify Studio|Why-Dotify-Studio]]
 * [[History|History]]
 * [[Dotify Studio Context|Dotify-Studio-Context]]
   * [[Functional Overview|Functional-Overview]]
+  * [[Why Dotify Studio|Why-Dotify-Studio]]
 * [[Dotify CLI Context|Dotify-CLI-Context]]
+  * [[Why Dotify CLI|Why-Dotify]]
+
+***
+
 * [[Quality Attributes|Quality-Attributes]]
 * [[Design|Design]]
   * [[Service Discovery|Service-discovery]]
@@ -24,6 +26,9 @@
     * [[Issue tracking|Issues]]
     * [[Contribution Guidelines|Contribution-guidelines]]
   * [[Deployment|Deployment]]
+
+***
+
 * [[Localization|Localization]]
 * [[Offending Versions|Offending-Versions]]
 * Future
