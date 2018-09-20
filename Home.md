@@ -1,9 +1,9 @@
 Welcome to the Brailleapps wiki!
 
 Our objectives are:
-  1. to provide open-source braille solutions written in Java
-  1. to define shareable braille components and to provide proof-of-concept implementations for those components
-  1. to implement functionality needed by our community
+  - to provide open-source braille solutions written in Java
+  - to define shareable braille components and to provide proof-of-concept implementations for those components
+  - to implement functionality needed by our community
 
 See the sidebar for a complete list of topics covered. Note that this is a software development oriented wiki. For user documentation, see the documentation supplied with the application. 
 
