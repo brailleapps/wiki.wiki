@@ -4,9 +4,10 @@
 * [[Dotify Studio Context|Dotify-Studio-Context]]
   * [[Functional Overview|Functional-Overview]]
   * [[Why Dotify Studio|Why-Dotify-Studio]]
-  * [[Dotify Studio History|Dotify-Studio-History]]
+  * [[Dotify Studio History|History]]
 * [[Dotify CLI Context|Dotify-CLI-Context]]
   * [[Why Dotify CLI|Why-Dotify]]
+  * [[Dotify-CLI-History|History]]
 
 ***
 
