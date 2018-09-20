@@ -1,8 +1,3 @@
-# History
-
-## Braille Utils
-After the PEF-format had been created in 2007, it became evident that embosser manufacturers couldn't commit to implementing support for the format directly in their embossers for the forseable future. Therefore, support for the PEF-format was implemented in the Daisy Pipeline. The first purpose was to support embossing of PEF-files and converting them to text. Over time other tasks were added to aid the production process. Converting from text to PEF was added to support conversion of existing braille files. The addition of validation made the process more reliable. The split and merge functionality enabled producers who were using software that couldn't handle multiple volumes at once to continue working with that software. Eventually, these features were moved from the Daisy Pipeline and collected in a separate project called Braille Utils with its own CLI. The code moved to Google code in late 2010 and again to Github in the spring of 2015. 
-
 ## Dotify
 The story began in 2006 with the _Braille In Daisy_ project. In that project, we attempted to include Braille in the Daisy Consortium family of formats. During a meeting in Stockholm in December 2006, ideas for a new Braille translator system based on XSL-FO was presented by SBS representatives. We all felt that the idea was worth investigating.
 
@@ -13,3 +8,8 @@ For the sake of collaboration, the code for Dotify was kept in the Daisy Pipelin
 The legacy of the days as a Daisy Pipeline transformer were for a long time evident in the use of the org.daisy.util package, but it too were replaced when integration with Daisy Pipeline 2 started in 2015.
 
 In February 2017, the Braille Utils CLI were merged into the Dotify CLI.
+
+In September 2018, the Braille Utils API were merged into the Dotify API.
+
+### Braille Utils
+After the PEF-format had been created in 2007, it became evident that embosser manufacturers couldn't commit to implementing support for the format directly in their embossers for the forseable future. Therefore, support for the PEF-format was implemented in the Daisy Pipeline. The first purpose was to support embossing of PEF-files and converting them to text. Over time other tasks were added to aid the production process. Converting from text to PEF was added to support conversion of existing braille files. The addition of validation made the process more reliable. The split and merge functionality enabled producers who were using software that couldn't handle multiple volumes at once to continue working with that software. Eventually, these features were moved from the Daisy Pipeline and collected in a separate project called Braille Utils with its own CLI. The code moved to Google code in late 2010 and again to Github in the spring of 2015. 
