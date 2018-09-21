@@ -7,12 +7,11 @@
   * [[Dotify CLI|Dotify-CLI-Context]]
   * [[Roles|Roles]]
 * [[Functional Overview|Functional-Overview]]
-
+* [[Constraints|Constraints]]
 
 ***
 
 * [[Quality Attributes|Quality-Attributes]]
-* [[Constraints|Constraints]]
 * [[Design|Design]]
   * [[Service Discovery|Service-discovery]]
   * [[Dotify|Dotify-Design]]
