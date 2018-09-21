@@ -37,6 +37,6 @@ Support for Swedish contracted braille was part of the original plan, but is sti
 
 # Other #
 ## Dotify Studio ##
-Dotify Studio is the most ambitions implementation of the brailleapps apis yet, but so far it doesn't support the full range of tools found in Dotify/Braille Utils. See
+Dotify Studio is the most ambitions implementation of the Dotify API yet, but so far it doesn't support the full range of tools found in Dotify CLI. See
 [#33](https://github.com/brailleapps/dotify-studio/issues/33), 
 [#36](https://github.com/brailleapps/dotify-studio/issues/36).
