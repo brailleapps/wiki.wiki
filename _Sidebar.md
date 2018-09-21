@@ -4,7 +4,7 @@
   * [[Functional Overview|Functional-Overview]]
 * [[Dotify CLI Context|Dotify-CLI-Context]]
   * [[Why Dotify CLI|Why-Dotify]]
-* [[Dotify Studio vs. Daisy Pipeline 2|Why-Dotify-Studio]]
+* [[Dotify Studio vs. Daisy Pipeline 2|Dotify-Studio-vs.-Daisy-Pipeline-2]]
 
 ***
 
