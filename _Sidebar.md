@@ -1,9 +1,11 @@
 * [[Welcome|Home]]
 * [[Why Use Dotify?|Why-Dotify]]
 * [[History|History]]
-* [[Dotify Studio Context|Dotify-Studio-Context]]
+* Dotify Studio
+  * [[Context|Dotify-Studio-Context]]
   * [[Functional Overview|Functional-Overview]]
-* [[Dotify CLI Context|Dotify-CLI-Context]]
+* Dotify CLI
+  * [[Context|Dotify-CLI-Context]]
 * [[Dotify Studio vs. Daisy Pipeline 2|Dotify-Studio-vs.-Daisy-Pipeline-2]]
 
 ***
