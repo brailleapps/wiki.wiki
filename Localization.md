@@ -9,17 +9,15 @@ Localization for a particular locale may in fact involve adding support for seve
 
 ## Current localization support
 
-|Area|En|Sv&#x2020;|No|De|Da|Fi|
+|Area|En|Sv|No|De|Da|Fi|
 |---|---|---|---|---|---|---|
 |Dotify Studio user interface|&#x2713;|&#x2713;|&#x2713;|-|-|-|
 |Braille translations|-|&#x2713;|-|-|-|-|
-|Hyphenation&#x2021;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|-|
+|Hyphenation&#x2020;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|-|
 |Product texts|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|-|
 |Written numbers|&#x2713;|&#x2713;|&#x2713;|-|-|&#x2713;|
 
-&#x2020; Some localization items require the `sv-SE` locale and do not support the `sv` locale. This is a known issue, see https://github.com/brailleapps/issues/issues/22.
-
-&#x2021; Hyphenation for around 50 additional locales are supported, but not listed here because they were imported in a bulk from another source (i.e. noone is caring for them).
+&#x2020; Hyphenation for around 50 additional locales are supported, but not listed here because they were imported in a bulk from another source (i.e. no-one is caring for them).
 
 ## Localization entry points
 ### Dotify Studio user interface
