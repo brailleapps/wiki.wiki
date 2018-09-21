@@ -1,5 +1,3 @@
-# Localization
-
 ## What to localize?
 There are several places where localization is required to fully support a locale. Localization is needed for:
 * user interactions
@@ -19,7 +17,7 @@ Localization for a particular locale may in fact involve adding support for seve
 |Product texts|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|-|
 |Written numbers|&#x2713;|&#x2713;|&#x2713;|-|-|&#x2713;|
 
-&#x2020; Some localization items require the `sv-SE` locale and does not support the `sv` locale. This is a known issue, see https://github.com/brailleapps/issues/issues/22.
+&#x2020; Some localization items require the `sv-SE` locale and do not support the `sv` locale. This is a known issue, see https://github.com/brailleapps/issues/issues/22.
 
 &#x2021; Hyphenation for around 50 additional locales are supported, but not listed here because they were imported in a bulk from another source (i.e. noone is caring for them).
 
