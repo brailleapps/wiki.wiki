@@ -2,8 +2,6 @@
 
 Dotify is perhaps the world's most advanced braille production system, it is easy to use and easy for developers to extend.
 
-Need more arguments? Read on.
-
 ## Java Based ##
 Dotify is a pure Java framework which makes it suitable for various applications including workstations, servers and embedded systems without changes to the code. Run on a server today and embed the same code in a device tomorrow. For users as well as for developers, this means that Dotify works as expected on Linux, Mac and Windows without any platform specific configuration.  
 
