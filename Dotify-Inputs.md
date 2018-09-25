@@ -1,16 +1,15 @@
 # Input formats #
-## DTBook ##
-DTBook is currently the main input format.
-
-## Epub 3 ##
-Epub 3 is supported as an input format.
-
-## HTML ##
-HTML is supported as an input format, but it must be well-formed XML, meaning that not all HTML will be accepted, even if it is technically valid HTML.
-
-## OBFL ##
-OBFL is the format used in Dotify to express the formatting.
-## XML ##
-Rudimentary support for any well-formed XML is implemented using a heuristic block detection: elements that contain text (but don’t have ancestors that do) are considered blocks (paragraphs). All other elements are ignored, but text content is always preserved.
-## Plain text ##
-Support for plain text is implemented by looking for new line characters (CR/LF). The output is designed to mimic the layout of the input, but with hyphenation, translation and pagination applied to it.
+<dl>
+<dt>DTBook</dt>
+<dd>DTBook is the primary input format.</dd>
+<dt>Epub 3</dt>
+<dd>Epub 3 is supported.</dd>
+<dt>HTML</dt>
+<dd>HTML is supported, but it must be well-formed XML, meaning that not all HTML will be accepted, even if it is technically valid HTML.</dd>
+<dt>OBFL</dt>
+<dd>OBFL is the format used in Dotify to express the formatting. All other formats will be translated to OBFL before formatting.</dd>
+<dt>XML</dt>
+<dd>Rudimentary support for any well-formed XML is implemented using a heuristic paragraph detection: elements that contain text (but don’t have ancestors that do) are considered paragraphs. All other elements are ignored, but text content is always preserved.</dd>
+<dt>Plain text</dt>
+<dd>Plain text is supported by looking for new line characters (CR/LF). The output is designed to mimic the layout of the input, but with hyphenation, translation and pagination applied to it.</dd>
+</dl>
