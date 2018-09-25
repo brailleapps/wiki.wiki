@@ -6,7 +6,7 @@ In the DP2 environment, the input and output files are not validated, making the
 Error messages in the DP2 environment are not as good as they could be.
 
 ## Tables ##
-Tables have been implemented, but could be improved. Speed could be improved by limiting the options tried. Also, there are some changes needed to the layout and the code should be cleaned up. See the [Tables project](https://github.com/orgs/brailleapps/projects/7).
+Tables have been implemented, but could be improved. Speed could be improved by limiting the options tried. Also, there are some changes needed to the layout and the code should be cleaned up. See the [tables project](https://github.com/orgs/brailleapps/projects/7).
 
 ## Epub/html ##
 Only valid XHTML can be used.
