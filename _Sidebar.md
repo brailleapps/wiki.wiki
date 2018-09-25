@@ -1,7 +1,14 @@
 * [[Welcome|Home]]
 * [[Why Use Dotify?|Why-Dotify]]
   * [[Dotify Studio vs. Daisy Pipeline 2|Dotify-Studio-vs.-Daisy-Pipeline-2]]
+* File Formats
+  * [[Input|Dotify-Inputs]]
+  * [[Output|Dotify-Outputs]]
 * [[History|History]]
+
+***
+
+**Architecture Documentation**
 * Context
   * [[Dotify Studio|Dotify-Studio-Context]]
   * [[Dotify CLI|Dotify-CLI-Context]]
@@ -9,25 +16,23 @@
 * [[Functional Overview|Functional-Overview]]
 * [[Constraints|Constraints]]
 
-***
 
 * [[Quality Attributes|Quality-Attributes]]
-* [[Design|Design]]
+* [[Principles|Principles]]
+  * [[Documentation|Documentation]]
+    * [[Project Types|Types]]
+* Software Architecture
+  * [[Design|Design]]
+    * [[Dotify|Dotify-Design]]
+  * [[Components|Dotify-Components]]
+  * [[Shareable Items|Dotify-Shareable-Items]]
+* Code
   * [[Service Discovery|Service-discovery]]
-  * [[Dotify|Dotify-Design]]
-    * [[Inputs|Dotify-Inputs]]
-    * [[Outputs|Dotify-Outputs]]
-    * [[Components|Dotify-Components]]
-    * [[Shareable Items|Dotify-Shareable-Items]]
-* Coding
   * [[Project Overview|Overview-of-Brailleapps-projects]]
-  * [[Principles|Principles]]
-    * [[Documentation|Documentation]]
-      * [[Project Types|Types]]
-  * [[Development Environment|Development-Environment]]
-    * [[Issue tracking|Issues]]
-    * [[Contribution Guidelines|Contribution-guidelines]]
-  * [[Deployment|Deployment]]
+* [[Development Environment|Development-Environment]]
+  * [[Issue tracking|Issues]]
+  * [[Contribution Guidelines|Contribution-guidelines]]
+* [[Deployment|Deployment]]
 
 ***
 
