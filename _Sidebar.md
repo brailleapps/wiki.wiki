@@ -15,8 +15,6 @@
   * [[Roles|Roles]]
 * [[Functional Overview|Functional-Overview]]
 * [[Constraints|Constraints]]
-
-
 * [[Quality Attributes|Quality-Attributes]]
 * [[Principles|Principles]]
   * [[Documentation|Documentation]]
