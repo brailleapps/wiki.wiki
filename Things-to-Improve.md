@@ -1,6 +1,6 @@
 # From the Daisy Pipeline 2 project #
 ## Validation [STARTED] ##
-In the DP2 environment, the input and output files are not validated, making the process of detecting errors in the input or in the conversion slower. See [dotify.task-api#7](https://github.com/brailleapps/dotify.task-api/issues/7) for way to implement this.
+In the DP2 environment, the input and output files are not validated, making the process of detecting errors in the input or in the conversion slower. See [streamline-api#7](https://github.com/brailleapps/streamline-api/issues/7) for way to implement this.
 
 ## Error messages ##
 Error messages in the DP2 environment are not as good as they could be.
