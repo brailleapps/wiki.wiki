@@ -1,9 +1,6 @@
 * [[Welcome|Home]]
 * [[Why Use Dotify?|Why-Dotify]]
   * [[Dotify Studio vs. Daisy Pipeline 2|Dotify-Studio-vs.-Daisy-Pipeline-2]]
-* File Formats
-  * [[Input|Dotify-Inputs]]
-  * [[Output|Dotify-Outputs]]
 * [[History|History]]
 
 ***
@@ -14,6 +11,7 @@
   * [[Dotify CLI|Dotify-CLI-Context]]
   * [[Roles|Roles]]
 * [[Functional Overview|Functional-Overview]]
+  * [[Converter Inputs & Outputs|Converter-Inputs-and-Outputs]]
 * [[Constraints|Constraints]]
 * [[Quality Attributes|Quality-Attributes]]
 * [[Principles|Principles]]
