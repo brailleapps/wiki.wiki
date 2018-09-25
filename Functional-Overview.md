@@ -2,7 +2,7 @@ Dotify is an open source braille formatting system. It accepts source documents 
 
 ## Main Features
 With Dotify, a user can:
-  * Formats a source document as braille
+  * Converts a source document into braille
     * From: DTBook, ePub 3, HTML, OBFL, XML or plain text
     * To: PEF, OBFL, ASCII braille or plain text
   * Emboss a PEF-file
