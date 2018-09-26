@@ -24,7 +24,7 @@
   * [[Shareable Items|Dotify-Shareable-Items]]
 * Code
   * [[Service Discovery|Service-discovery]]
-  * [[Project Overview|Projects-Overview]]
+  * [[Project Overview|Overview-of-Projects]]
   * [[Component Type Access Rules|Component-Type-Access-Rules]]
 * [[Development Environment|Development-Environment]]
   * [[Issue tracking|Issues]]
