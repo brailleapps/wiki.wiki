@@ -1,4 +1,4 @@
-Every component type has its own access rules. The access rules are implied in [[Project Types|Types]]. Here we'll list them explicitly.
+Every component type has its own access rules. The access rules are implicitly defined in [[Project Types|Types]]. Here we'll list them explicitly.
 
 - Application components can access
   - Consumer, API and Library components
