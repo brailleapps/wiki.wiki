@@ -18,8 +18,7 @@
   * [[Documentation|Documentation]]
     * [[Project Types|Types]]
 * Software Architecture
-  * [[Design|Design]]
-    * [[Dotify|Dotify-Design]]
+  * [[Design|Dotify-Design]]
   * [[Layers|Dotify-Layers]]
   * [[Components|Dotify-Components]]
   * [[Shareable Items|Dotify-Shareable-Items]]
