@@ -2,14 +2,13 @@ The following principles apply to all the projects in the brailleapps organizati
 
 If you're having trouble with an item, please contact us so that we can improve them.
 
-## Misc
-* Always use tests to verify your changes
-* Release as often as needed, but make sure that you have a plan with each major and minor release
-* Avoid mandatory configuration
-* Encode all source code with UTF-8
-* Prefer copy constructors and copy methods over `Object.clone()`
-* Use Travis
-* Keep Gradle build files IDE agnostic (don't add IDE specific code to the Gradle builds)
+## General
+The code should aim to be:
+  * Small
+  * Extensible
+  * Platform independent
+  * Independent of third party libraries (to the greatest extent possible)
+  * Easy for others to extend (by providing additional implementations)
 
 ## Committing code
 * Every commit must build and test o.k. (make sure that all tests pass before committing code)
@@ -46,3 +45,12 @@ The service segment should change when no changes to the API have taken place. E
 
 ### Updating the version number
 For each new commit, review your changes and determine if the commit contains changes that would require a change in major or minor version. If it does, compare the current snapshot version with the version number of the latest release (there should be a tag). If the latest release already has a lower major (in case of a major change) or lower minor version (in case of a minor change), you don't have to do anything. If it conflicts with the latest release, update the snapshot version so that it is possible to simply remove the snapshot suffix when the next release is prepared.
+
+## Misc
+* Always use tests to verify your changes
+* Release as often as needed, but make sure that you have a plan with each major and minor release
+* Avoid mandatory configuration
+* Encode all source code with UTF-8
+* Prefer copy constructors and copy methods over `Object.clone()`
+* Use Travis
+* Keep Gradle build files IDE agnostic (don't add IDE specific code to the Gradle builds)
