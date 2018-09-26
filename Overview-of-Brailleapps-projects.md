@@ -5,23 +5,22 @@ The following is a brief overview of projects.
 ## Dotify
 The goal of these projects is to provide braille translation and formatting as well as the core functionality needed to interact with PEF-files and to provide implementations for commonly used software/hardware related to PEF-files.
 
-### Applications
+### [[Applications|Types#application]]
 - [dotify-cli](https://github.com/brailleapps/dotify-cli)
 - [dotify-studio](https://github.com/brailleapps/dotify-studio)
 
 ### Distributions
 - [dotify-studio-installer](https://github.com/brailleapps/dotify-studio-installer)
 
-### APIs
+### [[APIs|Types#api]]
 - [dotify.api](https://github.com/brailleapps/dotify.api)
 - [streamline-api](https://github.com/brailleapps/streamline-api)
 
-### Library bundles
+### [[Library bundles|Types#library-bundle]]
 - [dotify.common](https://github.com/brailleapps/dotify.common)
-- [streamline-engine](https://github.com/brailleapps/streamline-engine)
 - [streamline-cli](https://github.com/brailleapps/streamline-cli)
 
-### Provider bundles
+### [[Provider bundles|Types#provider-bundle]]
 - [braille-utils.impl](https://github.com/brailleapps/braille-utils.impl)
 - [dotify.hyphenator.impl](https://github.com/brailleapps/dotify.hyphenator.impl)
 - [dotify.task.impl](https://github.com/brailleapps/dotify.task.impl)
@@ -30,15 +29,16 @@ The goal of these projects is to provide braille translation and formatting as w
 - [dotify.formatter.impl](https://github.com/brailleapps/dotify.formatter.impl)
 - [docs-to-html](https://github.com/brailleapps/docs-to-html)
 
-### Consumer bundles
+### [[Consumer bundles|Types#consumer-bundle]]
+- [streamline-engine](https://github.com/brailleapps/streamline-engine)
 - [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
 
 ## Developer Tools
 
-### Applications
+### [[Applications|Types#application]]
 - [dotify.devtools.gui](https://github.com/brailleapps/dotify.devtools.gui)
 
-### Library bundles
+### [[Library bundles|Types#library-bundle]]
 - [dotify.devtools](https://github.com/brailleapps/dotify.devtools)
 
 ## Archived projects
