@@ -20,6 +20,7 @@
 * Software Architecture
   * [[Design|Design]]
     * [[Dotify|Dotify-Design]]
+  * [[Layers|Dotify-Layers]]
   * [[Components|Dotify-Components]]
   * [[Shareable Items|Dotify-Shareable-Items]]
 * Code
