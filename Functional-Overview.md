@@ -4,7 +4,9 @@ Dotify is an open source braille formatting system. It accepts source documents 
 A __Braille Transcriber__ wants to edit source files and PEF-files.
 
 ## Preview PEF-files
-A __Braille Transcriber__ wants to visually preview the braille before embossing. This role also wants to be able to replace braille patterns with the corresponding letter (according to the user's language) to aid proofreading.
+A __Braille Transcriber__ wants to visually preview the braille, typically before accepting a conversion result or as part of an acquisition process. This role also wants to be able to replace braille patterns with the corresponding letters (according to the user's language) to aid proofreading.
+
+A __Copy Operator__ wants to visually preview the braille before or after embossing. This role also wants to be able to replace braille patterns with the corresponding letters (according to the user's language) to ensure that the correct document is embossed.
 
 ## Convert a source document into braille
 A __Braille Transcriber__ wants to convert a source document into Braille. The process should be as automatic as possible, but source document may need to be edited and the result may need to be manually checked.
