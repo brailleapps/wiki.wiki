@@ -5,7 +5,7 @@
 ## Core technologies ##
  * Java
  * XSLT
- * PEF
- * OBFL
+* [PEF](https://github.com/braillespecs/pef)
+* [OBFL](https://github.com/braillespecs/obfl)
 
 [[What is PEF and OBFL|PEF-and-OBFL]]?
