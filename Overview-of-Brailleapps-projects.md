@@ -1,7 +1,6 @@
 The following is a brief overview of projects. 
  
-## Dotify
-The goal of these projects is to provide braille translation and formatting as well as the core functionality needed to interact with PEF-files and to provide implementations for commonly used software/hardware related to PEF-files.
+## Regular projects
 
 ### [[Applications|Types#application]]
 - [dotify-cli](https://github.com/brailleapps/dotify-cli)
@@ -31,7 +30,13 @@ The goal of these projects is to provide braille translation and formatting as w
 - [streamline-engine](https://github.com/brailleapps/streamline-engine)
 - [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
 
-## Developer Tools
+## Non-code projects
+The following projects do not contain any code.
+- [wiki](https://github.com/brailleapps/wiki)
+- [issues](https://github.com/brailleapps/issues)
+- [brailleapps.github.io](https://github.com/brailleapps/brailleapps.github.io)
+
+## Developer tools
 
 ### [[Applications|Types#application]]
 - [dotify.devtools.gui](https://github.com/brailleapps/dotify.devtools.gui)
@@ -47,8 +52,3 @@ Most of the projects above originated in the following archived projects.
 - [dotify](https://github.com/brailleapps/dotify)
 - [e2u](https://github.com/brailleapps/e2u)
 
-## Other
-The following projects do not contain any code.
-- [wiki](https://github.com/brailleapps/wiki)
-- [issues](https://github.com/brailleapps/issues)
-- [brailleapps.github.io](https://github.com/brailleapps/brailleapps.github.io)
