@@ -1,9 +1,13 @@
 # Design #
-## Main technology ##
-Java 8 or later
+
+## Main technologies ##
+ * Java 8 (or later)
+ * XSLT 2.0 (or later)
+* [PEF](https://github.com/braillespecs/pef)
+* [OBFL](https://github.com/braillespecs/obfl)
 
 ## Additional technologies ##
-Java SPI, StAX, OSGi, XSLT, Schematron, Relax NG, [Streamline Engine](https://github.com/brailleapps/streamline-engine)
+Java SPI, StAX, OSGi, Schematron, Relax NG, [Streamline Engine](https://github.com/brailleapps/streamline-engine)
 
 Building and testing: JUnit, Gradle, Git
 
