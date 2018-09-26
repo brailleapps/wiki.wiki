@@ -26,6 +26,7 @@
 * Code
   * [[Service Discovery|Service-discovery]]
   * [[Project Overview|Overview-of-Brailleapps-projects]]
+  * [[Component Type Access Rules|Component-Type-Access-Rules]]
 * [[Development Environment|Development-Environment]]
   * [[Issue tracking|Issues]]
   * [[Contribution Guidelines|Contribution-guidelines]]
