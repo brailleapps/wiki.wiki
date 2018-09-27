@@ -1,14 +1,15 @@
 # Components
 
-All components are Java API's with factories where implementations can be discovered using SPI or OSGi.
+![https://docs.google.com/drawings/d/e/2PACX-1vTZW1T0PYQhcw9WXoo1NaV1M1iEahEXVydhadKi-Eprg7c8JFhs2oB_GUUyhgbKlEegWlKfuf7p1Hi_/pub?w=1000&h=838&dummy=.jpg](https://docs.google.com/drawings/d/e/2PACX-1vTZW1T0PYQhcw9WXoo1NaV1M1iEahEXVydhadKi-Eprg7c8JFhs2oB_GUUyhgbKlEegWlKfuf7p1Hi_/pub?w=1000&h=838&dummy=.jpg)
 
-![https://docs.google.com/drawings/d/1HduCLj3bXulcgdDwWaHuAM4Pfx0SM4V91JtZ9xXq2HQ/pub?w=1014&h=468&dummy=.jpg](https://docs.google.com/drawings/d/1HduCLj3bXulcgdDwWaHuAM4Pfx0SM4V91JtZ9xXq2HQ/pub?w=1014&h=468&dummy=.jpg)
+Figure: Summary of important Dotify components.
 
-## Source format interpreter
-Source format interpreters acts as interpreter between a source format and OBFL, so that the formatter can understand how to perform the layout.
+## Tasks
+Tasks convert between a source format and a target format. If the source and target formats are the same, it's called an _enhancer_. In the Dotify system, the converter between OBFL and PEF is the most important one, since that's where the layout is rendered.
 
-### Limitations
-A single file is required as input and as output.
+### Functionality and features
+Typically, the input and output are both single files, but file sets are also supported. In this case, a point of entry into the file set must be supplied, called a manifest file.
+
 
 ## Formatter
 The formatting component aims to produce formatted braille using the OBFL-file as its input.
