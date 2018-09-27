@@ -4,6 +4,12 @@
 
 Figure: Summary of important Dotify components.
 
+## Streamline Engine
+The Streamline Engine is responsible for converting between a source format and a target format. It finds a route from the source format to the target format using as many intermediary [[tasks|Dotify-Components#Tasks]] as necessary.
+
+### Functionality and features
+A large number of source formats can be funneled into a smaller number of formats for which converters to OBFL are available. Using this pattern, an efficient implementation process is created where additional source formats can be added without knowledge of OBFL and perhaps even using existing converters. For example, the [dotify.markdown](https://github.com/brailleapps/dotify.markdown) implementation provides a conversion from markdown to braille with very little effort (when added to Dotify).
+
 ## Tasks
 Tasks convert between a source format and a target format. If the source and target formats are the same, it's called an _enhancer_. In the Dotify system, the converter between OBFL and PEF is the most important one, since that's where the layout is rendered.
 
