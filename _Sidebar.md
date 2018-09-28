@@ -1,7 +1,4 @@
 * [[Welcome|Home]]
-* [[Why Use Dotify?|Why-Dotify]]
-
-***
 
 **Architecture Documentation**
 * [[Context|Context]]
