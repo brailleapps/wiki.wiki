@@ -1,6 +1,6 @@
 Dotify is an open source software system that can be used to create, emboss and manage braille files. It converts source documents into formatted braille. It also supports embossing and managing braille in PEF-format, for example converting to and from "braille" text formats.
 
-_Dotify_ consists of two applications, _Dotify Studio_ and _Dotify CLI_. They have the same functionality, with a few exceptions. When a distinction is necessary, their full names are used.
+_Dotify_ consists of two applications, _Dotify Studio_ and _Dotify CLI_. They have the same functionality, with a few exceptions. When distinction is necessary, their full names are used.
 
 ## Why use Dotify?
 - Dotify is perhaps the world's most advanced braille production system, it is easy to use and easy for developers to extend.
