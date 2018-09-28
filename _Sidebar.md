@@ -6,9 +6,7 @@
 ***
 
 **Architecture Documentation**
-* Context
-  * [[Dotify Studio|Dotify-Studio-Context]]
-  * [[Dotify CLI|Dotify-CLI-Context]]
+* [[Context|Dotify-Context]]
   * [[Roles|Roles]]
 * [[Functional Overview|Functional-Overview]]
   * [[Converter Inputs & Outputs|Converter-Inputs-and-Outputs]]
