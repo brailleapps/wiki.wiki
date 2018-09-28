@@ -1,3 +1,5 @@
+The purpose of this section is to provide a functional overview. See below for descriptions of the most important use cases.
+
 ## Edit a file
 A __Braille Transcriber__ wants to edit a source file, or a PEF-file.
 
