@@ -6,7 +6,7 @@
 ***
 
 **Architecture Documentation**
-* [[Context|Dotify-Context]]
+* [[Context|Context]]
   * [[Roles|Roles]]
 * [[Functional Overview|Functional-Overview]]
   * [[Converter Inputs & Outputs|Converter-Inputs-and-Outputs]]
