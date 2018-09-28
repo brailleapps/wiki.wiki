@@ -5,8 +5,8 @@
 
 **Architecture Documentation**
 * [[Context|Context]]
-  * [[Dotify Studio vs. Daisy Pipeline 2|Dotify-Studio-vs.-Daisy-Pipeline-2]]
   * [[Roles|Roles]]
+  * [[Dotify Studio vs. Daisy Pipeline 2|Dotify-Studio-vs.-Daisy-Pipeline-2]]
   * [[History|History]]
 * [[Functional Overview|Functional-Overview]]
   * [[Converter Inputs & Outputs|Converter-Inputs-and-Outputs]]
