@@ -1,5 +1,3 @@
-Dotify is an open source braille formatting system. It accepts source documents as inputs and produces embosser-ready formatted braille as output. In addition, it supports embossing and managing braille in PEF-format, including converting to and from "braille" text formats.
-
 ## Edit a file
 A __Braille Transcriber__ wants to edit a source file, or a PEF-file.
 
