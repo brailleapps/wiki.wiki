@@ -1,11 +1,11 @@
 Three roles have been identified.
 
-### Braille Transcriber
+### Braille Editor
 This is someone who is responsible for creating braille files. The braille files are primarily created from a source material such as a web page or a word document.
 
 In addition, this role sometimes needs to convert an existing braille file into PEF-format or fix errors directly in a PEF-file.
 
-### Copy Operator
+### Embosser Operator
 This is someone who is responsible for embossing braille on paper. Because the PEF-format is unambiguous, there is usually very little need for braille knowledge in this role.
 
 ### End User
