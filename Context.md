@@ -6,7 +6,7 @@ _Dotify_ consists of two applications, _Dotify Studio_ and _Dotify CLI_. They ha
 - Dotify is perhaps the world's most advanced braille production system, it is easy to use and easy for developers to extend.
 - Dotify has been designed for high-volume, automated use from the very beginning, prioritizing reliability, speed and error free output.
 - Dotify is a pure Java system which makes it suitable for various platforms and environments such as workstations, servers and devices. It runs on Linux, Mac and Windows without any platform specific configuration.
-- The PEF-format (for embossing) and the OBFL-format (for formatting), are specified and maintained separately. This  separation ensures that errors and problems can be identified, discussed and resolved more efficiently. It also encourages other uses for these formats.
+- The PEF-format (for embossing) and the OBFL-format (for formatting) are specified and maintained separately. This  separation ensures that errors and problems can be identified, discussed and resolved more efficiently. It also encourages other uses for these formats.
 - Dotify uses a modular design where components can be added, replaced or integrated into other solutions individually.
 
 ## Dotify Studio System Context
