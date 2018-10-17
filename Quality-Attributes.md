@@ -17,7 +17,9 @@ From http://www.ece.ubc.ca/~matei/EECE417/BASS/ch04lev1sec3.html
   - relevant options, given the user's context and environment
 
 ### Accessibility
-The applications should be usable with screen readers and braille displays.
+| source | stimulus | artifact | environment | response | response measure |
+|--|--|--|--|--|--|
+| A user | uses | the system | with screen reader or braille display | to perform tasks | successfully |
 
 ## Reliability
 An error free output is important, because the result may not be manually checked. Therefore, improve reliability by discarding any incorrect output and informing the user. Examples of situations where the output should be discarded include:
@@ -34,8 +36,8 @@ In addition, to prevent faults, implementations should:
 ## Performance
 | source | stimulus | artifact | environment | response | response measure |
 |--|--|--|--|--|--|
-| A user | starts a single job | in Streamline Engine | in Dotify Studio under normal operations | each step of the job is completed | within 500 ms |
-| A user | starts a single job | in Streamline Engine | in Daisy Pipeline 2 under normal operations | the job is completed | within 5 minutes |
+| A user | starts a job | in the system | under normal operations | each step of the job is completed | within 500 ms |
+| A user | starts a job | in the system | under normal operations | the job is completed | within 10 seconds |
 
 Also use shared resources efficiently (for example memory).
 
