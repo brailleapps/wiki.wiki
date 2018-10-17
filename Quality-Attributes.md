@@ -17,7 +17,7 @@ From http://www.ece.ubc.ca/~matei/EECE417/BASS/ch04lev1sec3.html
   - relevant options, given the user's context and environment
 
 ### Accessibility
-| source | stimulus | artifact | environment | response | response measure |
+| Source | Stimulus | Artifact | Environment | Response | Response measure |
 |--|--|--|--|--|--|
 | A user | uses | the system | with screen reader or braille display | to perform tasks | successfully |
 
@@ -34,7 +34,7 @@ In addition, to prevent faults, implementations should:
 - be thread safe
 
 ## Performance
-| source | stimulus | artifact | environment | response | response measure |
+| Source | Stimulus | Artifact | Environment | Response | Response measure |
 |--|--|--|--|--|--|
 | A user | starts a job | in the system | under normal operations | each step of the job is completed | within 500 ms |
 | A user | starts a job | in the system | under normal operations | the job is completed | within 10 seconds |
@@ -42,6 +42,11 @@ In addition, to prevent faults, implementations should:
 Also use shared resources efficiently (for example memory).
 
 ## Modifiability
+
+| Source | Stimulus | Artifact | Environment | Response | Response measure |
+|--|--|--|--|--|--|
+| A developer | adds a locale | to the user interface | at compile time | by adding and testing the files needed | in less than 15 minutes |
+
 Braille translation and formatting requirements are diverse. Knowing all the requirements beforehand is impossible. Therefore, it is important to design for modifiability, for example:
 
 - Maintain semantic coherence
