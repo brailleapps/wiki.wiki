@@ -1,5 +1,15 @@
 Quality attributes (also referred to as "non-functional requirements") are important, because they have the greatest influence on the software architecture.
 
+A quality attribute scenario should have the following parts:
+- Source of stimulus. This is some entity (a human, a computer system, or any other actuator) that generated the stimulus.
+- Stimulus. The stimulus is a condition that needs to be considered when it arrives at a system.
+- Environment. The stimulus occurs within certain conditions. The system may be in an overload condition or may be running when the stimulus occurs, or some other condition may be true.
+- Artifact. Some artifact is stimulated. This may be the whole system or some pieces of it.
+- Response. The response is the activity undertaken after the arrival of the stimulus.
+- Response measure. When the response occurs, it should be measurable in some fashion so that the requirement can be tested.
+
+From http://www.ece.ubc.ca/~matei/EECE417/BASS/ch04lev1sec3.html
+
 ## Usability
 - Support localization
 - APIs that might be exposed to users should been designed to provide:
@@ -22,8 +32,10 @@ In addition, to prevent faults, implementations should:
 - be thread safe
 
 ## Performance
-In an interactive desktop environment, the time per step in the streamline engine should not exceed 500 ms.
-In a server environment, the time per step in the streamline engine should not exceed 10 seconds.
+| source | stimulus | artifact | environment | response | response measure |
+|--|--|--|--|--|--|
+| A user | starts a single job | in Streamline Engine | in Dotify Studio under normal operations | each step of the job is completed | within 500 ms |
+| A user | starts a single job | in Streamline Engine | in Daisy Pipeline 2 under normal operations | the job is completed | within 5 minutes |
 
 Also use shared resources efficiently (for example memory).
 
