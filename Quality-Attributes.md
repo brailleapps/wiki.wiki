@@ -42,12 +42,15 @@ In addition, to prevent faults, implementations should:
 Also use shared resources efficiently (for example memory).
 
 ## Modifiability
+Braille translation and formatting requirements are diverse. Knowing all the requirements beforehand is impossible. Therefore, a high degree of modifiability is key.
 
 | Source | Stimulus | Artifact | Environment | Response | Response measure |
 |--|--|--|--|--|--|
-| A developer | adds a locale | to the user interface | at compile time | by adding and testing the files needed | in less than 15 minutes |
+| A developer | adds a locale | to the user interface, to localized product texts or to the hyphenation algorithm | at compile time | by adding and testing the files needed | in less than 15 minutes |
+| A developer | adds a locale | to braille translator or to written numbers | at compile time | by adding the required discovery mechanism to an existing implementation | in less than 15 minutes |
+| A system manager | adds embossers, papers, tables, export actions, preview providers, configuration templates, braille translators, hyphenators, written numbers implementations, etc | to the system | at configuration time | by adding the implementations to the plugins folder | in less than 30 seconds |
 
-Braille translation and formatting requirements are diverse. Knowing all the requirements beforehand is impossible. Therefore, it is important to design for modifiability, for example:
+Tactics for modifiablity:
 
 - Maintain semantic coherence
 - Generalize functionality. The more general a functionality is, the more likely that requested changes can be made by adjusting the input rather than by modifying the functionality. 
