@@ -13,7 +13,7 @@ Localization for a particular locale may in fact involve adding support for seve
 |---|---|---|---|---|---|---|
 |Dotify Studio user interface|&#x2713;|&#x2713;|&#x2713;|-|-|-|
 |Braille translations|-|&#x2713;|-|-|-|-|
-|Hyphenation&#x2020;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|-|
+|Hyphenation&#x2020;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|
 |Product texts|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|-|
 |Written numbers|&#x2713;|&#x2713;|&#x2713;|-|-|&#x2713;|
 
