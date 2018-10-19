@@ -16,21 +16,21 @@
   * [[Layers|Dotify-Layers]]
   * [[Components|Dotify-Components]]
   * [[Shareable Items|Dotify-Shareable-Items]]
+  * [[Future Direction|Future-Direction]]
+    * [[Things to Improve|Things-to-Improve]]
+    * [[Liblouis translation tables|Liblouis-translation-tables]]
+    * [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
+    * [[Java Modules Plan|Java-modules-plan]]
 * Code
   * [[Service Discovery|Service-discovery]]
   * [[Overview of Projects|Overview-of-Projects]]
   * [[Component Type Access Rules|Component-Type-Access-Rules]]
+  * [[Localization|Localization]]
 * [[Development Environment|Development-Environment]]
   * [[Issue tracking|Issues]]
   * [[Contribution Guidelines|Contribution-guidelines]]
 * [[Deployment|Deployment]]
 
 ***
-
-* [[Localization|Localization]]
 * [[Offending Versions|Offending-Versions]]
-* [[Future Direction|Future-Direction]]
-  * [[Things to Improve|Things-to-Improve]]
-  * [[Liblouis translation tables|Liblouis-translation-tables]]
-  * [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
-  * [[Java Modules Plan|Java-modules-plan]]
+
