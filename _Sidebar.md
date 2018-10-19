@@ -25,10 +25,10 @@
   * [[Service Discovery|Service-discovery]]
   * [[Overview of Projects|Overview-of-Projects]]
   * [[Component Type Access Rules|Component-Type-Access-Rules]]
-  * [[Localization|Localization]]
 * [[Development Environment|Development-Environment]]
   * [[Issue tracking|Issues]]
   * [[Contribution Guidelines|Contribution-guidelines]]
+  * [[Localization|Localization]]
 * [[Deployment|Deployment]]
 
 ***
