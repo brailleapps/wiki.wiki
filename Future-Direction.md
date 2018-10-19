@@ -1,4 +1,3 @@
-# Introduction #
 This document contains and overview of future plans and current progress. Strike through text is used to indicate recent changes, most often when something has been completed.
 
 # Support for additional languages #
