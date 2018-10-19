@@ -33,4 +33,4 @@
   * [[Things to Improve|Things-to-Improve]]
   * [[Liblouis translation tables|Liblouis-translation-tables]]
   * [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
-  * [[Java 9 Modules Plan|Java-9-modules-plan]]
+  * [[Java Modules Plan|Java-modules-plan]]
