@@ -6,7 +6,7 @@ Dotify is organized in four layers:
 
 All layers are allowed to use any lower layer in this stack.
 
-![https://docs.google.com/drawings/d/e/2PACX-1vR70IrmJYH7rLFtu5xdAQ0a0KcIDffIGPa0jPbKnn8YbAlUbe9vCvi8DA6EtyKuQPM_T0BydH5Axqn6/pub?w=458&h=280&dummy=.jpg](https://docs.google.com/drawings/d/e/2PACX-1vR70IrmJYH7rLFtu5xdAQ0a0KcIDffIGPa0jPbKnn8YbAlUbe9vCvi8DA6EtyKuQPM_T0BydH5Axqn6/pub?w=458&h=280&dummy=.jpg)
+![https://docs.google.com/drawings/d/e/2PACX-1vR70IrmJYH7rLFtu5xdAQ0a0KcIDffIGPa0jPbKnn8YbAlUbe9vCvi8DA6EtyKuQPM_T0BydH5Axqn6/pub?w=465&h=610&dummy=.jpg](https://docs.google.com/drawings/d/e/2PACX-1vR70IrmJYH7rLFtu5xdAQ0a0KcIDffIGPa0jPbKnn8YbAlUbe9vCvi8DA6EtyKuQPM_T0BydH5Axqn6/pub?w=465&h=610&dummy=.jpg)
 
 Figure: Summary of the layers in Dotify.
 
