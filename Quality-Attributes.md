@@ -48,9 +48,21 @@ Braille translation and formatting requirements are diverse. Knowing all the req
 |--|--|--|--|--|--|
 | A developer | adds a locale | to the user interface, to localized product texts or to the hyphenation algorithm | at compile time | by adding and testing the files needed | in less than 15 minutes |
 | A developer | adds a locale | to braille translator or to written numbers | at compile time | by adding the required discovery mechanism to an existing implementation | in less than 15 minutes |
-| A system manager | adds embossers, papers, tables, export actions, preview providers, configuration templates, braille translators, hyphenators, written numbers implementations, etc | to the system | at configuration time | by adding the implementations to the plugins folder | in less than 30 seconds |
+| A system manager | adds a plugin | to the system | at configuration time | by adding the artifact to the plugins folder | in less than 30 seconds |
 
-Tactics for modifiablity:
+Plugins:
+ - embosser
+ - paper
+ - table
+ - export action
+ - preview provider
+ - configuration template
+ - braille translator
+ - hyphenator
+ - written numbers implementation
+ - etc
+
+### Tactics for modifiablity
 
 - Maintain semantic coherence
 - Generalize functionality. The more general a functionality is, the more likely that requested changes can be made by adjusting the input rather than by modifying the functionality. 
