@@ -1,1 +1,1 @@
-The structure of this documentation is inspired by the blog post "[Agile software architecture documentation](http://www.codingthearchitecture.com/2016/05/31/agile_software_architecture_documentation.html)".
+The structure and content of this wiki is inspired by the blog post "[Agile software architecture documentation](http://www.codingthearchitecture.com/2016/05/31/agile_software_architecture_documentation.html)".
