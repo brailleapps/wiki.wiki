@@ -9,7 +9,7 @@ Our objectives are:
   - to implement functionality needed by our community
 
 ## What's new?
-You can use Github search to find [the most recently updated pages](https://github.com/search?l=&o=desc&q=repo%3Abrailleapps%2Fwiki&s=updated&type=Wikis).
+You can use Github search to find [the most recently updated pages](https://github.com/search?q=repo%3Abrailleapps%2Fwiki&s=updated&type=Wikis).
 
 ## Having problems?
 If you have found a problem in one of the applications, feel free to report it in the [common issue tracker](https://github.com/brailleapps/issues/issues). Or, if you know which component the error is in, you can use the issue tracker of the corresponding project.
