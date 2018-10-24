@@ -1,5 +1,5 @@
 * [[Welcome|Home]]
-* [[About This Wiki|About-this-wiki]]
+* [[Documentation Guidelines|Documentation-Guidelines]]
 
 **Architecture Documentation**
 * [[Context|Context]]
