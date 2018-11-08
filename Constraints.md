@@ -1,3 +1,9 @@
+_This section details external constraints that apply to the software._
+
+Audience: Everybody involved with the software development process.
+
+***
+
 ## Open Source
 Depending on commercial solutions for any part of the process should be avoided, because not all contributors can be expected to invest in such solutions.
 
