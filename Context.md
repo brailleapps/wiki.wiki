@@ -1,4 +1,4 @@
-_What is the system all about, how does it fit into the environment and who is using it?_
+_This section describes what the system is all about, how it fits into the environment and who is using it._
 
 Audience: Technical and non-technical people, inside and outside of the immediate software development team.
 
