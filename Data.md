@@ -1,3 +1,9 @@
+_This section describes data utilized by the software._
+
+Audience: Technical people in the software development team along with others that may help deploy, support and operate the software system.
+
+***
+
 Dotify doesn't keep a lot of data. The data that is kept by Dotify are stored as files, except for preferences which are stored in Java preferences.
 
 ## Preferences
