@@ -1,4 +1,8 @@
-The purpose of this section is to provide a functional overview. See below for descriptions of the most important use cases.
+_The purpose of this section is to summarise what the major functions of the software are._
+
+Audience: Technical and non-technical people, inside and outside of the immediate software development team.
+
+***
 
 ## Edit a file
 A __Braille Transcriber__ wants to edit a source file, or a PEF-file.
