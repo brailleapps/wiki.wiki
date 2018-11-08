@@ -1,4 +1,4 @@
-_Summarizes what the major functions of the software are._
+_This section summarizes what the major functions of the software are._
 
 Audience: Technical and non-technical people, inside and outside of the immediate software development team.
 
