@@ -1,3 +1,9 @@
+_This section describes the software architecture._
+
+Audience: Technical people in the software development team.
+
+***
+
 ## Main technologies
  * Java 8 (or later)
  * XSLT 2.0 (or later)
