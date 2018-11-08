@@ -1,3 +1,9 @@
+_This section summarizes the principles that have been used to design and build the software._
+
+Audience: Technical people in the software development team.
+
+***
+
 The following principles apply to all the projects in the brailleapps organization. Principles help to maintain consistency in the code base by ensuring that common problems are approached in the same way.
 
 If you're having trouble with an item, please contact us so that we can improve them.
