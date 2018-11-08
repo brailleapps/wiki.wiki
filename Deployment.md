@@ -1,3 +1,9 @@
+_This section describes the mapping between software architecture and infrastructure architecture._
+
+Audience: Technical people in the software development team along with others that may help deploy, support and operate the software system.
+
+***
+
 ## Publishing Artifacts
 Artifacts (in other words, a new version of a piece of the system) are automatically uploaded to Sonatype by Travis.
 
