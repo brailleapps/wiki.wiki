@@ -1,3 +1,9 @@
+_This section describes how to install tools and setup a development environment._
+
+Audience: Technical people in the software development team, especially those who are new to the team.
+
+***
+
 ## Building
 Building is done with [[Gradle|https://gradle.org/]]. Each project is built with
 
