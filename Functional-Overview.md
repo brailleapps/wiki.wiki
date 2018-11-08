@@ -1,4 +1,4 @@
-_The purpose of this section is to summarise what the major functions of the software are._
+_Summarizes what the major functions of the software are._
 
 Audience: Technical and non-technical people, inside and outside of the immediate software development team.
 
