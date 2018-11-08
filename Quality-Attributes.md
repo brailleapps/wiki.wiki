@@ -1,3 +1,9 @@
+_This section summarizes quality attributes (also referred to as non-functional requirements)._
+
+Audience: Technical people in the software development team.
+
+***
+
 Quality attributes (also referred to as "non-functional requirements") are important, because they have the greatest influence on the software architecture.
 
 A quality attribute scenario should have the following parts:
