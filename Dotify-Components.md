@@ -51,3 +51,25 @@ This component is responsible for hyphenating text. See the [project description
 
 ### Functionality and features
   * The hyphenation component design allows support for non-standard hyphenation
+
+## Embosser
+This component is responsible for communication with embossers.
+
+### Functionality and features
+  * Enables communication with any embosser through a common interface.
+
+## Paper
+This component is responsible for providing paper formats to be used with an embosser to:
+ - verify space requirements
+ - calculate margins
+
+### Functionality and features
+ - Provides a catalog of paper formats
+
+## Table
+This component is responsible for the mapping of braille patterns to characters transmitted to an embosser, with the intent to produce the same braille patterns on paper. The reverse is also possible, mapping characters to braille patterns.
+
+This component is similar to the translator component, but it has a different purpose and different features.
+
+### Functionality and features
+  - Provides a mapping between braille patterns and the characters used by the embossers to represent the same braille patterns
