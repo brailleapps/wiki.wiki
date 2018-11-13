@@ -20,7 +20,6 @@
   * [[Future Direction|Future-Direction]]
     * [[Things to Improve|Things-to-Improve]]
     * [[Liblouis translation tables|Liblouis-translation-tables]]
-    * [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
     * [[Java Modules Plan|Java-modules-plan]]
 * [[Code|Code]]
   * [[Service Discovery|Service-discovery]]
@@ -32,6 +31,8 @@
   * [[Localization|Localization]]
 * [[Data|Data]]
 * [[Deployment|Deployment]]
+* Decision Log
+  * [[2018-02-08: Beyond Java 8|Java-update-strategy-beyond-Java-8]]
 
 ***
 * [[Offending Versions|Offending-Versions]]
