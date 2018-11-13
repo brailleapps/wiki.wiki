@@ -22,7 +22,7 @@
     * [[Liblouis translation tables|Liblouis-translation-tables]]
     * [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
     * [[Java Modules Plan|Java-modules-plan]]
-* Code
+* [[Code|Code]]
   * [[Service Discovery|Service-discovery]]
   * [[Overview of Projects|Overview-of-Projects]]
   * [[Component Type Access Rules|Component-Type-Access-Rules]]
