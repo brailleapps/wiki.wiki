@@ -32,7 +32,7 @@
 * [[Data|Data]]
 * [[Deployment|Deployment]]
 * Decision Log
-  * [[2018-02-08: Beyond Java 8|Java-update-strategy-beyond-Java-8]]
+  * 2018-02-08: [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
 
 ***
 * [[Offending Versions|Offending-Versions]]
