@@ -69,4 +69,4 @@ public static EmbosserCatalog newInstance() {
 ```
 While it would be possible to create a more dynamic solution to this problem, it is important to remember that this pattern *only exists in order to support both OSGi and SPI*. Therefore, hacking the discovery mechanism for SPI contexts doesn't solve any problem, aside from, perhaps, one of aesthetics.
 
-See also the [[Java 9 modules plan|Java-9-modules-plan]].
+See also the [[Java modules plan|Java-modules-plan]].
