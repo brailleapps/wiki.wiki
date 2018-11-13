@@ -31,7 +31,8 @@
 * [[Data|Data]]
 * [[Deployment|Deployment]]
 * [[Decision Log|Decision-Log]]
-  * [[Liblouis translation tables|Liblouis-translation-tables]]
+  * [[Specification for Liblouis translation tables|Specification-for-Liblouis-translation-tables]]
+  * [[Support for Liblouis translation files|Support-for-Liblouis-translation-files]]
   * [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
 
 ***
