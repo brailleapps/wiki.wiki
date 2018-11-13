@@ -31,7 +31,7 @@
   * [[Localization|Localization]]
 * [[Data|Data]]
 * [[Deployment|Deployment]]
-* Decision Log
+* [[Decision Log|Decision-Log]]
   * 2018-02-08: [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
 
 ***
