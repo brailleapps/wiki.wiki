@@ -1,5 +1,5 @@
 The java update strategy going forward is this:
-- Whenever a new Java version becomes publicly available, use it for subsequent builds and releases
+- Whenever a new Java version becomes publicly available, use it for subsequent builds and releases, if possible
 - Don't change the major version number for components based on JDK version
 - Distribute the latest Java runtime with the application
 
