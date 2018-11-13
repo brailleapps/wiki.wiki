@@ -18,7 +18,7 @@ Our aim is to create an interface flexible enough to be able to benefit from exi
 A hyphenation component could of course be shared between different systems. They don't even have to be braille systems.
 
 ### Embossing
-Even if you have a completely different system for producing braille, you could still benefit from the embosser support in the Braille Utils implemementations.
+Even if you have a completely different system for producing braille, you could still benefit from the embossing support in [braille-utils.impl](https://github.com/brailleapps/braille-utils.impl).
 
 ## Files
 A file that complies with a given specification can be shared between systems, even if they share none of the code. Sharing files is therefore often a good way to begin a joint effort.
