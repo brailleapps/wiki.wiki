@@ -1,3 +1,9 @@
+The java update strategy going forward is this:
+- Whenever a new Java version becomes publicly available, use it for subsequent builds and releases
+- Don't change the major version number for components based on JDK version
+- Distribute the latest Java runtime with the application
+
+## Rationale
 Over the years the Java community has been spoiled with excellent backwards compatibility. I can run my 2005 project on Java 8 without recompiling. Now compare this with other platforms. For example, pretty much every major iOS release has introduced compiler errors and broken already compiled and deployed code.
 
 Starting with Java 9, the release schedule for Java has changed from a fixed feature frame to a fixed time frame. This inevitably changes how we plan our own releases.
@@ -8,13 +14,4 @@ A more reasonable approach would be to always support the _current version_ of t
 
 **What about environments that can't be updated to the latest version?** Well, as Oracle is also moving away from Java Webstart, the message is clear: Don't rely on a Java runtime being installed on the system, distribute the Java runtime with the application. The addition of Jlink also pushes in this direction by allowing customization of the Java runtime to the specific needs of a single application. The insight that end users are not going to keep up with the six month cycle has perhaps contributed to this change in direction. In any case, distributing a matching Java runtime with the application seems like the only viable option if the environment cannot be controlled. However, this is currently blocked by the removal of javapackager in Java 11, see http://openjdk.java.net/jeps/343
 
-**What about IDE and build tools?** Java 9 has been especially problematic to add support for. Neither Eclipse nor Gradle are fully there yet.* Going forward, these problems are likely going to be smaller. One reason is the already mentioned smaller steps between major versions, another is that disruptive changes in Java are extremely rare. Java 9 is an exception, not the norm.
-
-&#42; Eclipse Oxygen.2 with Buildship 2.2.1 is able to compile and run on Java 9 (without module support). Gradle seems to be a long way from supporting modules, see https://github.com/gradle/gradle/issues/890 and https://github.com/zyxist/chainsaw
-
-**What about the module system?** Moving to the module system introduced in Java 9 is imperative in the long run, but the migration path and timing is less clear, especially given the current state of IDEs and build tools. Unfortunately, it may very well be the case that making releases for Java 10, 11 or even 12 comes before modularization, depending on when/if Oracle will remove support for the classpath system.
-
-So the strategy going forward is this:
-- Whenever a new Java version becomes publicly available, use it for subsequent builds and releases
-- Don't change the major version number for components based on JDK version
-- Distribute the latest Java runtime with the application
+**What about the module system?** Moving to the module system introduced in Java 9 is imperative in the long run, but the migration path and timing is less clear, especially given the current state of IDEs and build tools. Gradle seems to be a long way from supporting modules, see https://github.com/gradle/gradle/issues/890 and https://github.com/zyxist/chainsaw. This also affects Eclipse, as it cannot configure a modular project based on `build.gradle`. Currently, a modular project has to be manually configured, which is then overwritten by Buildship when updating the Gradle build.  It may very well be the case that modularization doesn't get priority until Oracle announces that support for the classpath system will be removed (if ever).
