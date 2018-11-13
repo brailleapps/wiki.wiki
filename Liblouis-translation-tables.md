@@ -1,4 +1,4 @@
-## Rationale for a separating the translation files from the Liblouis implementation ##
+## Rationale for separating the translation files from the Liblouis implementation ##
 A **specification** for the Liblouis translation files is crucial for maintaining the existing braille translations because it makes sure that the files can be sufficiently understood regardless of the evolution of the Liblouis implementation. Each and every translation is typically not reviewed whenever a change is made in the implementation. Therefore, without a documentation of intent, the integrity of these files will be compromised.
 
 Separating the translation files from the Liblouis implementation is important for several reasons:
