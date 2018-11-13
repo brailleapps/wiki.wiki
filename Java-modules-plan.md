@@ -17,3 +17,6 @@ The need for OSGi in these projects can be questioned because:
 - Modules in Java ensures encapsulation of module internal packages
 
 Java modules will be the primary model for encapsulation. Therefore, it makes sense that SPI is the primary model for service discovery. This means that some classes in the public API may not be OSGi compatible. This should be clearly documented, so that these classes are not used by mistake in an OSGi context.
+
+## Schedule
+Moving to the module system introduced in Java 9 is imperative in the long run, but the migration path and timing is less clear, especially given the current state of IDEs and build tools. Gradle seems to be a long way from supporting modules, see https://github.com/gradle/gradle/issues/890 and https://github.com/zyxist/chainsaw. This also affects Eclipse, as it cannot configure a modular project based on `build.gradle`. Currently, a modular project has to be manually configured, which is then overwritten by Buildship when updating the Gradle build.  It may be the case that modularization doesn't get sufficient priority until Oracle announces that support for the classpath system will be removed (if ever).
