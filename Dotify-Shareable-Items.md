@@ -1,9 +1,13 @@
-# Shareable items
-
 ## Implementations
 Implementations can be shared in a variety of ways. In the case of Dotify components, the easiest and most efficient way is of course to use the Java API's. Other techniques have to be utilized for sharing between technical platforms.
 
-### Source format interpreter
+- [Converters](#converters)
+- [Formatter](#formatter)
+- [Translation](#translation)
+- [Hyphenation](#hyphenation)
+- [Embossing](#embossing)
+
+### Converters
 It is possible to share the component that is responsible for interpreting the source format. A good example of this is the Braille CSS to OBFL code in the Daisy Pipeline 2.
 
 ### Formatter
@@ -22,6 +26,13 @@ Even if you have a completely different system for producing braille, you could 
 
 ## Files
 A file that complies with a given specification can be shared between systems, even if they share none of the code. Sharing files is therefore often a good way to begin a joint effort.
+
+- [OBFL](#obfl)
+- [PEF](#pef)
+- [Translation rules](#translation-rules)
+- [Translation tests](#translation-tests)
+- [Hyphenation patterns](#hyphenation-patterns)
+- [Localization data](#localization-data)
 
 ### OBFL
 As described in [[Dotify History|History#dotify]], we have adopted an approach similar to XSL-FO for print formatting, using a specific language for Braille formatting rather than an xml+stylesheet approach. This has the advantage of being very flexible and streamlined to the task at hand. The possible downside is that it is perhaps more difficult to understand for non-developers than xml+stylesheet. However, an xml+stylesheet approach can always be appended to a formatting language implementation as a pre-processing step, if needed.
