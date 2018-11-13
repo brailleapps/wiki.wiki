@@ -1,4 +1,4 @@
-These following artifacts breaks semantic versioning:
+The following artifacts violate semantic versioning:
 
 * dotify.api
   * 2.0.0 - package versions used are identical to those in 1.x.y releases
