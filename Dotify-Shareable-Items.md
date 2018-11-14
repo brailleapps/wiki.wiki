@@ -18,7 +18,7 @@ Implementations can be shared in a variety of ways. In the case of Dotify compon
 <dd>A hyphenation component could of course be shared between different systems. They don't even have to be braille systems.</dd>
 
 <dt>Embossing</dt>
-<dd>Even if you have a completely different system for producing braille, you could still benefit from the embossing support in [braille-utils.impl](https://github.com/brailleapps/braille-utils.impl).</dd>
+<dd>Even if you have a completely different system for producing braille, you could still benefit from the embossing support in <a href="https://github.com/brailleapps/braille-utils.impl">braille-utils.impl</a>.</dd>
 </dl>
 
 ## Files
