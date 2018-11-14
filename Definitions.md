@@ -4,6 +4,9 @@ This section includes a list of definitions that could be useful to know.
 <dt>Daisy Pipeline 2</dt>
 <dd>A file format conversion framework created by the Daisy Consortium. For more information, see the <a href="http://daisy.github.io/pipeline/">project website</a>.</dd>
 
+<dt>Liblouis</dt>
+<dd>Liblouis is a braille translator and formatter. For more information, see the <a href="http://liblouis.org/">project website</a>.</dd>
+
 <dt>OBFL</dt>
 <dd>The Open Braille Formatting Language is a language for braille formatting. It is conceptually similar to XSL-FO. For more information, see the <a href="http://github.com/braillespecs/obfl">Github project for OBFL</a>.</dd>
 
