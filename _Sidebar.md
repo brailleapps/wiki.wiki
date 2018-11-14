@@ -1,5 +1,6 @@
 * [[Welcome|Home]]
 * [[Documentation Guidelines|Documentation-Guidelines]]
+* [[Definitions|Definitions]]
 
 **Architecture Documentation**
 * [[Context|Context]]
