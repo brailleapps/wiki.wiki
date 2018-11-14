@@ -6,3 +6,5 @@ This section includes a list of definitions that could be useful to know.
 
 <dt>PEF</dt>
 <dd>The Portable Embosser Format is a format that is used for braille embossing and archiving. For more information, see the <a href="http://github.com/braillespecs/pef">Github project for PEF</a>.</dd>
+
+</dl>
