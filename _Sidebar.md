@@ -32,9 +32,9 @@
 * [[Data|Data]]
 * [[Deployment|Deployment]]
 * [[Decision Log|Decision-Log]]
-  * [[Specification for Liblouis translation tables|Specification-for-Liblouis-translation-tables]]
-  * [[Support for Liblouis translation files|Support-for-Liblouis-translation-files]]
-  * [[Beyond Java 8|Java-update-strategy-beyond-Java-8]]
+  * [[ADR 1: Specification for Liblouis translation tables|ADR-1:-Specification-for-Liblouis-translation-tables]]
+  * [[ADR 2: Support for Liblouis translation files|ADR-2:-Support-for-Liblouis-translation-files]]
+  * [[ADR 3: Beyond Java 8|ADR-3:-Java-update-strategy-beyond-Java-8]]
 
 ***
 * [[Offending Versions|Offending-Versions]]
