@@ -1,5 +1,5 @@
 __Date__: \<unknown\><br/>
-__Status__: Accepted
+__Status__: Replaced by [[ADR 4|ADR-4:-Support-for-braille-translations]]
 
 ## Decision
 Create a Java implementation to support Liblois translation files.
