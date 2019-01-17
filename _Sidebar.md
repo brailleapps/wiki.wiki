@@ -35,6 +35,7 @@
   * [[ADR 1: Specification for Liblouis translation tables|ADR-1:-Specification-for-Liblouis-translation-tables]]
   * [[ADR 2: Support for Liblouis translation files|ADR-2:-Support-for-Liblouis-translation-files]]
   * [[ADR 3: Beyond Java 8|ADR-3:-Java-update-strategy-beyond-Java-8]]
+  * [[ADR 4: Support for braille translations|ADR-4:-Support-for-braille-translations]]
 
 ***
 * [[Offending Versions|Offending-Versions]]
