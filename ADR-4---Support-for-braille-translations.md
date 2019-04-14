@@ -1,6 +1,6 @@
 __Date__: 2019-01-17<br/>
 __Status__: Accepted<br/>
-__Superscedes__: [[ADR 2|ADR-2:-Support-for-Liblouis-translation-files]]
+__Superscedes__: [[ADR 2|ADR-2---Support-for-Liblouis-translation-files]]
 
 ## Decision
 Integrate with the existing Liblouis implementation.
