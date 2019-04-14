@@ -1,11 +1,11 @@
 __Date__: \<unknown\><br/>
-__Status__: Replaced by [[ADR 4|ADR-4:-Support-for-braille-translations]]
+__Status__: Replaced by [[ADR 4|ADR-4---Support-for-braille-translations]]
 
 ## Decision
 Create a Java implementation to support Liblois translation files.
 
 ## Rationale
-When a [[specification for Liblouis translation tables|ADR-1:-Specification-for-Liblouis-translation-tables]] is in place and maintained properly, a Java implementation of this format can be realized. By implementing support for the Liblouis table format in Java, Dotify users can enjoy support for all the languages developed in Liblouis over the years while remaining technically coherent and highly portable.
+When a [[specification for Liblouis translation tables|ADR-1---Specification-for-Liblouis-translation-tables]] is in place and maintained properly, a Java implementation of this format can be realized. By implementing support for the Liblouis table format in Java, Dotify users can enjoy support for all the languages developed in Liblouis over the years while remaining technically coherent and highly portable.
 
 ### Why not use the existing implementation?
 
