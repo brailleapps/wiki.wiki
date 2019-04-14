@@ -11,11 +11,9 @@ The following is a brief overview of projects.
 
 ### [[APIs|Types#api]]
 - [dotify.api](https://github.com/brailleapps/dotify.api)
-- [streamline-api](https://github.com/brailleapps/streamline-api)
 
 ### [[Library bundles|Types#library-bundle]]
 - [dotify.common](https://github.com/brailleapps/dotify.common)
-- [streamline-cli](https://github.com/brailleapps/streamline-cli)
 
 ### [[Provider bundles|Types#provider-bundle]]
 - [braille-utils.impl](https://github.com/brailleapps/braille-utils.impl)
@@ -24,10 +22,8 @@ The following is a brief overview of projects.
 - [dotify.text.impl](https://github.com/brailleapps/dotify.text.impl)
 - [dotify.translator.impl](https://github.com/brailleapps/dotify.translator.impl)
 - [dotify.formatter.impl](https://github.com/brailleapps/dotify.formatter.impl)
-- [docs-to-html](https://github.com/brailleapps/docs-to-html)
 
 ### [[Consumer bundles|Types#consumer-bundle]]
-- [streamline-engine](https://github.com/brailleapps/streamline-engine)
 - [braille-utils.pef-tools](https://github.com/brailleapps/braille-utils.pef-tools)
 
 ## Non-code projects
@@ -51,4 +47,3 @@ Most of the projects above originated in the following archived projects.
 - [brailleutils](https://github.com/brailleapps/brailleutils)
 - [dotify](https://github.com/brailleapps/dotify)
 - [e2u](https://github.com/brailleapps/e2u)
-
