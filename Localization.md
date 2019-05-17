@@ -9,15 +9,91 @@ Localization for a particular locale may in fact involve adding support for seve
 
 ## Current localization support
 
-|Area|En|Sv|No|De|Da|Fi|
-|---|---|---|---|---|---|---|
-|Dotify Studio user interface|&#x2713;|&#x2713;|&#x2713;|-|-|-|
-|Braille translations|-|&#x2713;|-|-|-|-|
-|Hyphenation&#x2020;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|
-|Product texts|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|-|
-|Written numbers|&#x2713;|&#x2713;|&#x2713;|-|-|&#x2713;|
-
-&#x2020; Hyphenation for around 50 additional locales are supported, but not listed here because they were imported in a bulk from another source (i.e. no-one is caring for them).
+|Language|User interface|Braille|Hyphenation|Product texts|Written numbers|
+|---|---|---|---|---|---|
+|Afrikaans| |&#x2713;|&#x2713;| | |
+|Arabic| |&#x2713;| | | |
+|Armenian| | |&#x2713;| | |
+|Assamese| |&#x2713;|&#x2713;| | |
+|Awadhi| |&#x2713;| | | |
+|Basque| | |&#x2713;| | |
+|Bengali| |&#x2713;|&#x2713;| | |
+|Braj| |&#x2713;| | | |
+|Bulgarian| | |&#x2713;| | |
+|Catalan| |&#x2713;|&#x2713;| | |
+|Cherokee| |&#x2713;| | | |
+|Chinese (Latin)| | |&#x2713;| | |
+|Croatian| |&#x2713;|&#x2713;| | |
+|Czech| |&#x2713;|&#x2713;| | |
+|Danish| |&#x2713;|&#x2713;|&#x2713;| |
+|Dutch| |&#x2713;|&#x2713;| | |
+|Dutch (Belgium)| |&#x2713;| | | |
+|English|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|
+|English (United Kingdom)| |&#x2713;|&#x2713;| | |
+|English (United States)| |&#x2713;|&#x2713;|&#x2713;| |
+|Esperanto| |&#x2713;|&#x2713;| | |
+|Esperanto (xsistemo)| |&#x2713;| | | |
+|Estonian| | |&#x2713;| | |
+|Finnish| |&#x2713;|&#x2713;|&#x2713;|&#x2713;|
+|Finnish (Finland)| | |&#x2713;|&#x2713;|&#x2713;|
+|French| |&#x2713;|&#x2713;| | |
+|French (France)| | |&#x2713;| | |
+|Gallegan| | |&#x2713;| | |
+|Geez| |&#x2713;| | | |
+|German| |&#x2713;|&#x2713;|&#x2713;| |
+|German (Germany)| | |&#x2713;|&#x2713;| |
+|Greek| |&#x2713;| | | |
+|Gujarati| |&#x2713;|&#x2713;| | |
+|Hawaiian| |&#x2713;| | | |
+|Hindi| |&#x2713;|&#x2713;| | |
+|Hungarian| |&#x2713;|&#x2713;| | |
+|Icelandic| | |&#x2713;| | |
+|Indonesian| | |&#x2713;| | |
+|Interlingua| | |&#x2713;| | |
+|Inuktitut| |&#x2713;| | | |
+|Irish| |&#x2713;|&#x2713;| | |
+|Italian| | |&#x2713;| | |
+|Kannada| |&#x2713;|&#x2713;| | |
+|Khasi| |&#x2713;| | | |
+|Korean| |&#x2713;| | | |
+|Lao| | |&#x2713;| | |
+|Latin| | |&#x2713;| | |
+|Latvian| |&#x2713;|&#x2713;| | |
+|Lithuanian| |&#x2713;|&#x2713;| | |
+|Malayalam| |&#x2713;|&#x2713;| | |
+|Manipuri| |&#x2713;| | | |
+|Maori| |&#x2713;| | | |
+|Marathi| |&#x2713;|&#x2713;| | |
+|Mongolian| |&#x2713;| | | |
+|Nepali| |&#x2713;| | | |
+|Norwegian|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|
+|Norwegian (Norway)| | |&#x2713;|&#x2713;|&#x2713;|
+|Norwegian Bokmål| | |&#x2713;| |&#x2713;|
+|Norwegian Nynorsk| | |&#x2713;| |&#x2713;|
+|Oriya| |&#x2713;|&#x2713;| | |
+|Panjabi| |&#x2713;|&#x2713;| | |
+|Persian| |&#x2713;| | | |
+|Polish| |&#x2713;|&#x2713;| | |
+|Portuguese| |&#x2713;|&#x2713;| | |
+|Romanian| | |&#x2713;| | |
+|Russian| |&#x2713;|&#x2713;| | |
+|Sanskrit| |&#x2713;|&#x2713;| | |
+|Serbian| |&#x2713;| | | |
+|Serbian (Latin)| | |&#x2713;| | |
+|Sindhi| |&#x2713;| | | |
+|Slovak| |&#x2713;| | | |
+|Slovenian| |&#x2713;|&#x2713;| | |
+|Spanish| |&#x2713;|&#x2713;| | |
+|Swedish|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|
+|Swedish (Sweden)|&#x2713;|&#x2713;|&#x2713;|&#x2713;|&#x2713;|
+|Tamil| |&#x2713;|&#x2713;| | |
+|Telugu| |&#x2713;|&#x2713;| | |
+|Turkish| |&#x2713;|&#x2713;| | |
+|Turkmen| | |&#x2713;| | |
+|Ukrainian| | |&#x2713;| | |
+|Urdu| |&#x2713;| | | |
+|Vietnamese| |&#x2713;| | | |
+|Welsh| |&#x2713;|&#x2713;| | |
 
 ## Localization entry points
 ### Dotify Studio user interface
