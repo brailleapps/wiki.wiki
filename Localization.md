@@ -9,6 +9,8 @@ Localization for a particular locale may in fact involve adding support for seve
 
 ## Current localization support
 
+_Note that some languages may not show up in a user interface, even if they are listed below._
+
 |Language|User interface|Braille|Hyphenation|Product texts|Written numbers|
 |---|---|---|---|---|---|
 |Afrikaans| |&#x2713;|&#x2713;| | |
