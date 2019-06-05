@@ -1,19 +1,23 @@
 This document contains and overview of future plans and current progress. Strike through text is used to indicate recent changes, most often when something has been completed.
 
-# Support for additional languages #
-Supporting more languages would make it a better production tool. 
+# ~Support for additional languages~ #
+~Supporting more languages would make it a better production tool.~
 
-__This feature is critical for wide adoption.__
+~__This feature is critical for wide adoption.__~
+
+Note: Implemented in version 1.0.0.
 
 ## Support for a braille translation format ##
 Support for a braille translation format would make it easier to add new languages and is a missing piece in the suite of specifications, e.g. [Liblouis table format](https://github.com/snaekobbi/liblouis-table-spec).
 
 __This feature is important for wide adoption.__
 
-# Support for non XML-compliant HTML #
-Most HTML-documents are not XML-compliant. This is to be expected, as most versions of HTML aren't based on XML. However, Dotify requires XML-compliant HTML (i.e. XHTML) which is most common in XML-based work flows.
+# ~Support for non XML-compliant HTML~ #
+~Most HTML-documents are not XML-compliant. This is to be expected, as most versions of HTML aren't based on XML. However, Dotify requires XML-compliant HTML (i.e. XHTML) which is most common in XML-based work flows.~
 
-__This feature is important for wide adoption.__
+__~This feature is important for wide adoption.~__
+
+Note: Implemented in version 1.0.0.
 
 # CSS support #
 A braille friendly interpretation of standard CSS instructions would enable users to easily convert any xml based 
